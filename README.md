@@ -58,9 +58,9 @@ Open `http://127.0.0.1:4173/fdn-website/` (requests to `/` redirect to `/fdn-web
 Deployment runs automatically through `.github/workflows/pages.yml` on every push to `main` (and via manual `workflow_dispatch`):
 
 1. Runs `python3 scripts/check.py`.
-2. Configures Pages via `actions/configure-pages@v5`.
-3. Uploads `./site` via `actions/upload-pages-artifact@v3`.
-4. Deploys via `actions/deploy-pages@v4`.
+2. Configures Pages via `actions/configure-pages@v6`.
+3. Uploads `./site` via `actions/upload-pages-artifact@v5`.
+4. Deploys via `actions/deploy-pages@v5`.
 
 ### One-time repository admin setup
 
