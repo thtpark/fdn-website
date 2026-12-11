@@ -3,10 +3,10 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Foundation — Self-Hosted, Founder-Governed Multi-Agent Engineering</title>
+    <title>Foundation — Autonomous AI Engineers, Governed by You</title>
     <meta
       name="description"
-      content="Foundation is a self-hosted Go coordination platform (v0.3.80) with native macOS (0.4.30) and iOS (0.3.26) Founder clients: single-writer SQLite authority, pinned SSH + inner mTLS, explicit approval and verification gates, realtime Messenger rooms, and multi-provider AI execution."
+      content="Self-hosted coordination for autonomous coding computers—with explicit approvals, independent reviews, realtime rooms, and native macOS and iOS apps."
     />
     <meta name="theme-color" content="#141022" />
     <link rel="canonical" href="https://thtpark.github.io/fdn-website/" />
@@ -15,10 +15,10 @@
 
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Foundation" />
-    <meta property="og:title" content="Foundation — Self-Hosted, Founder-Governed Multi-Agent Engineering" />
+    <meta property="og:title" content="Foundation — Autonomous AI Engineers, Governed by You" />
     <meta
       property="og:description"
-      content="Authoritative single-writer SQLite coordination, pinned SSH stdio + inner mTLS transport, explicit approval/verification gates, and native SwiftUI clients for macOS and iOS."
+      content="Self-hosted coordination for autonomous coding computers—with explicit approvals, independent reviews, and native macOS and iOS apps."
     />
     <meta property="og:url" content="https://thtpark.github.io/fdn-website/" />
     <meta property="og:image" content="https://thtpark.github.io/fdn-website/assets/og-card.png" />
@@ -26,14 +26,14 @@
     <meta property="og:image:height" content="630" />
     <meta
       property="og:image:alt"
-      content="Foundation multi-agent engineering platform featuring the mineral-iris diamond mark and macOS Founder AI Chat mock preview"
+      content="Foundation autonomous AI engineering platform with macOS Founder AI Chat and iOS app previews"
     />
 
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Foundation — Founder-Governed Multi-Agent Engineering" />
+    <meta name="twitter:title" content="Foundation — Autonomous AI Engineers, Governed by You" />
     <meta
       name="twitter:description"
-      content="Self-hosted Go coordination service (v0.3.80) with pinned SSH + mTLS, single-writer SQLite, and native macOS (0.4.30) and iOS (0.3.26) apps."
+      content="Self-hosted multi-agent engineering with explicit approvals, independent verification, and native macOS and iOS apps."
     />
     <meta name="twitter:image" content="https://thtpark.github.io/fdn-website/assets/og-card.png" />
 
@@ -49,18 +49,18 @@
             class="brand-mark"
             src="./assets/brand/foundation-diamond.svg"
             alt=""
-            width="32"
-            height="32"
+            width="30"
+            height="30"
             aria-hidden="true"
           />
           <span>Foundation</span>
-          <span class="version-pill">v0.3.80</span>
+          <span class="version-pill">v0.3.82</span>
         </a>
 
         <nav class="primary-nav" aria-label="Primary">
-          <a class="nav-link" href="#architecture">Architecture</a>
+          <a class="nav-link" href="#apps">Apps</a>
+          <a class="nav-link" href="#workflow">How It Works</a>
           <a class="nav-link" href="#capabilities">Capabilities</a>
-          <a class="nav-link" href="#clients">Native Clients</a>
           <a class="nav-link" href="#quick-start">Quick Start</a>
           <a class="nav-link" href="#docs">Docs</a>
         </nav>
@@ -91,9 +91,9 @@
 
       <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation" hidden>
         <ul class="mobile-nav-list">
-          <li><a href="#architecture">Architecture &amp; Security</a></li>
-          <li><a href="#capabilities">Core Capabilities</a></li>
-          <li><a href="#clients">Native Clients (macOS &amp; iOS)</a></li>
+          <li><a href="#apps">macOS &amp; iOS Apps</a></li>
+          <li><a href="#workflow">How It Works</a></li>
+          <li><a href="#capabilities">Capabilities</a></li>
           <li><a href="#quick-start">Quick Start</a></li>
           <li><a href="#docs">Documentation</a></li>
           <li>
@@ -108,23 +108,21 @@
     <main id="main">
       <!-- HERO -->
       <section id="top" class="hero" aria-labelledby="hero-heading">
-        <div class="container hero-grid">
-          <div class="hero-copy">
-            <div class="eyebrow-row">
-              <span class="eyebrow-badge">
-                <span class="eyebrow-dot" aria-hidden="true"></span>
-                Self-hosted Go v0.3.80 · macOS 0.4.30 · iOS 0.3.26
-              </span>
-            </div>
+        <div class="container">
+          <div class="hero-intro">
+            <span class="eyebrow-badge">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              Self-hosted · macOS · iOS · Linux
+            </span>
 
             <h1 id="hero-heading">
-              Founder-governed <span class="hero-accent">multi&#8209;agent engineering</span> and operations.
+              Autonomous AI engineers,<br />
+              <span class="hero-accent">governed by you.</span>
             </h1>
 
             <p class="hero-lead">
-              Foundation coordinates autonomous coding computers behind one authoritative SQLite service,
-              pinned SSH stdio and inner mTLS transport, explicit approval and independent verification gates,
-              and native SwiftUI apps for macOS and iOS.
+              Coordinate autonomous coding computers from your own server—with explicit approvals,
+              independent reviews, and native macOS and iOS apps.
             </p>
 
             <div class="hero-cta-row">
@@ -135,39 +133,22 @@
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                Explore on GitHub
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+                  <path d="M8 0C3.58 0 0 3.65 0 8.15c0 3.6 2.29 6.66 5.47 7.74.4.08.55-.18.55-.39 0-.19-.01-.82-.01-1.49-2.01.38-2.53-.5-2.69-.96-.09-.23-.48-.96-.82-1.15-.28-.15-.68-.53-.01-.54.63-.01 1.08.59 1.23.83.72 1.23 1.87.88 2.33.67.07-.53.28-.88.51-1.08-1.78-.2-3.64-.91-3.64-4.03 0-.89.31-1.62.82-2.19-.08-.2-.36-1.03.08-2.15 0 0 .67-.22 2.2.84a7.5 7.5 0 0 1 4 0c1.53-1.06 2.2-.84 2.2-.84.44 1.12.16 1.95.08 2.15.51.57.82 1.29.82 2.19 0 3.13-1.87 3.83-3.65 4.03.29.25.54.74.54 1.5 0 1.08-.01 1.95-.01 2.22 0 .21.15.47.55.39A8.17 8.17 0 0 0 16 8.15C16 3.65 12.42 0 8 0Z" />
+                </svg>
+                GitHub
               </a>
-              <a class="btn btn-ghost" href="#clients">Inspect Native Clients</a>
-            </div>
-
-            <div class="hero-specs" aria-label="Core technical specifications">
-              <div class="spec-chip">
-                <span class="spec-chip-label">SQLite WAL · SQL15</span>
-                <span class="spec-chip-value">Single-writer authority, protocol v2, API/schema 2</span>
-              </div>
-              <div class="spec-chip">
-                <span class="spec-chip-label">Pinned SSH + mTLS</span>
-                <span class="spec-chip-value">Forced stdio gateway, kernel peer UID, no TCP API</span>
-              </div>
-              <div class="spec-chip">
-                <span class="spec-chip-label">4 Provider Adapters</span>
-                <span class="spec-chip-value">Codex, Copilot, Antigravity CLI, local Qwen 3.8 27B</span>
-              </div>
-              <div class="spec-chip">
-                <span class="spec-chip-label">Verified Delivery</span>
-                <span class="spec-chip-value">Explicit sign-off and independent verification before done</span>
-              </div>
             </div>
           </div>
 
-          <div>
+          <div class="hero-showcase">
             <div class="hero-stage">
               <button
-                class="device-trigger"
+                class="device-trigger hero-mac-trigger"
                 type="button"
                 data-lightbox-platform="macos"
                 data-lightbox-index="1"
-                aria-label="Inspect full-resolution macOS Founder AI Chat mock preview"
+                aria-label="Inspect full-resolution macOS Founder AI Chat preview"
               >
                 <div class="macos-frame">
                   <picture>
@@ -176,7 +157,7 @@
                       src="./assets/screenshots/macos/founder-chat.png"
                       width="1600"
                       height="1065"
-                      alt="Foundation for macOS Founder AI Chat with Copilot model picker, executed actions, named entity links, and Allow & Run or Deny destructive-action confirmation (mock-data preview)"
+                      alt="Foundation for macOS Founder AI Chat with action confirmation preview (mock data)"
                     />
                   </picture>
                 </div>
@@ -188,7 +169,7 @@
                   type="button"
                   data-lightbox-platform="ios"
                   data-lightbox-index="3"
-                  aria-label="Inspect full-resolution iOS realtime room conversation mock preview"
+                  aria-label="Inspect full-resolution iOS realtime room preview"
                 >
                   <div class="ios-frame">
                     <div class="ios-screen">
@@ -198,7 +179,7 @@
                           src="./assets/screenshots/ios/08-room-conversation.png"
                           width="720"
                           height="1564"
-                          alt="Foundation for iOS realtime room conversation with reply quotes, resolved task and run links, PDF attachment, and read receipts (mock-data preview)"
+                          alt="Foundation for iOS realtime team room conversation preview (mock data)"
                         />
                       </picture>
                     </div>
@@ -208,844 +189,628 @@
             </div>
 
             <div class="stage-caption-row">
-              <span class="preview-tag">Mock-data UI previews</span>
-              <span>
-                Rendered from deterministic test fixtures in
-                <code class="inline-code">fdn-ui-macos</code> (0.4.30) and
-                <code class="inline-code">fdn-ui-ios</code> (0.3.26). Click either screen to inspect full resolution.
-              </span>
+              <div class="stage-caption-left">
+                <span class="preview-tag">Mock-data previews</span>
+                <span>Click either app to inspect full resolution.</span>
+              </div>
+              <a class="stage-browse-link" href="#apps">Browse all 16 screens ↓</a>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- ARCHITECTURE & SECURITY -->
-      <section id="architecture" class="section section-dark" aria-labelledby="arch-heading">
+      <!-- NATIVE APPS SHOWCASE -->
+      <section id="apps" class="section section-surface" aria-labelledby="apps-heading">
         <div class="container">
-          <div class="section-header">
-            <span class="section-kicker">Architecture &amp; Security</span>
-            <h2 id="arch-heading">Authority lives on one server. Keys stay on their own computer.</h2>
-            <p>
-              Foundation separates local agent execution from server-enforced policy without introducing
-              HTTP/gRPC listeners, bearer bootstrap tokens, or distributed database claims.
-            </p>
-          </div>
-
-          <div class="diagram-card">
-            <div class="diagram-header">
-              <span class="diagram-title">End-to-End Trust &amp; Transport Topology (fdn v0.3.80)</span>
-              <span class="diagram-meta">API/Schema 2 · Protobuf v2 · Server SQL15 · Local SQL1</span>
+          <div class="section-bar">
+            <div class="section-header section-header--compact">
+              <span class="section-kicker">Native Apps</span>
+              <h2 id="apps-heading">One workspace across Mac, iPhone, and iPad.</h2>
             </div>
 
-            <div class="diagram-svg-wrap">
-              <svg
-                class="arch-diagram"
-                viewBox="0 0 1180 404"
-                role="img"
-                aria-labelledby="arch-svg-title arch-svg-desc"
-                xmlns="http://www.w3.org/2000/svg"
-              >
-                <title id="arch-svg-title">Foundation system architecture diagram</title>
-                <desc id="arch-svg-desc">
-                  Enrolled Founder devices (macOS and iOS) and unattended worker computers run agent-identity,
-                  agent-service, and agent-cli as the existing OS user. They connect over pinned SSH stdio
-                  (fdn-api and fdn-join forced gateway) plus inner mTLS with kernel peer UID binding to the
-                  Linux fdn-service host, which owns single-writer SQLite WAL (SQL15), the UID-ACL content store,
-                  the root account helper, and encrypted age backups.
-                </desc>
-                <defs>
-                  <linearGradient id="nodeDark" x1="0" y1="0" x2="1" y2="1">
-                    <stop offset="0%" stop-color="#282042" />
-                    <stop offset="100%" stop-color="#1b1530" />
-                  </linearGradient>
-                  <linearGradient id="nodeAccent" x1="0" y1="0" x2="1" y2="1">
-                    <stop offset="0%" stop-color="#4e3b88" />
-                    <stop offset="100%" stop-color="#31245b" />
-                  </linearGradient>
-                  <marker id="arrowIris" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-                    <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#b7a6eb" />
-                  </marker>
-                </defs>
-
-                <!-- Column 1: Enrolled Computers -->
-                <rect x="14" y="18" width="356" height="172" rx="14" fill="url(#nodeDark)" stroke="#b7a6eb" stroke-opacity="0.34" stroke-width="1.4" />
-                <text x="32" y="46" fill="#b7a6eb" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="700">FOUNDER DEVICES (MULTI-DEVICE)</text>
-                <text x="32" y="70" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="15.5" font-weight="700">macOS 0.4.30 · iOS 0.3.26 · CLI</text>
-                <text x="32" y="96" fill="#d4cce8" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5">• Fresh keypair per device (device register/revoke)</text>
-                <text x="32" y="117" fill="#d4cce8" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5">• agent-cli observe stream / Go XCFramework</text>
-                <text x="32" y="138" fill="#d4cce8" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5">• Manual-mode writes, AI Chat, tmux/noVNC</text>
-                <text x="32" y="159" fill="#d4cce8" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5">• Sole human-help &amp; global ai/manual authority</text>
-
-                <rect x="14" y="212" width="356" height="174" rx="14" fill="url(#nodeDark)" stroke="#b7a6eb" stroke-opacity="0.34" stroke-width="1.4" />
-                <text x="32" y="240" fill="#b7a6eb" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="700">UNATTENDED WORKER COMPUTERS</text>
-                <text x="32" y="264" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="15.5" font-weight="700">Linux / macOS · Single Work Slot</text>
-                <text x="32" y="290" fill="#d4cce8" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5">• Existing OS user runs identity &amp; runner daemons</text>
-                <text x="32" y="311" fill="#d4cce8" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5">• Peer-checked owner-only Unix proxy (0600/0700)</text>
-                <text x="32" y="332" fill="#d4cce8" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5">• Local SQL1 journals, outbox, private knowledge</text>
-                <text x="32" y="353" fill="#d4cce8" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5">• Codex, Copilot, Antigravity CLI, Qwen 3.8 27B</text>
-
-                <!-- Connectors Left to Center -->
-                <path d="M 370 104 L 424 166" fill="none" stroke="#b7a6eb" stroke-width="2" marker-end="url(#arrowIris)" />
-                <path d="M 370 296 L 424 236" fill="none" stroke="#b7a6eb" stroke-width="2" marker-end="url(#arrowIris)" />
-
-                <!-- Column 2: Transport Boundary -->
-                <rect x="430" y="74" width="298" height="254" rx="16" fill="url(#nodeAccent)" stroke="#ddd4f6" stroke-opacity="0.45" stroke-width="1.6" />
-                <text x="450" y="106" fill="#ebe5fa" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="700">TRANSPORT &amp; IDENTITY GATE</text>
-                <text x="450" y="132" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="16" font-weight="700">Pinned SSH + Inner mTLS</text>
-                <line x1="450" y1="148" x2="708" y2="148" stroke="#ddd4f6" stroke-opacity="0.28" />
-                <text x="450" y="174" fill="#f4f1fc" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5">• Dedicated SSH account &amp; UID per host</text>
-                <text x="450" y="198" fill="#f4f1fc" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5">• Forced fdn-api / fdn-join stdio gateway</text>
-                <text x="450" y="222" fill="#f4f1fc" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5">• No arbitrary shell, PTY, or forwarding</text>
-                <text x="450" y="246" fill="#f4f1fc" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5">• Kernel peer UID matches client mTLS cert</text>
-                <text x="450" y="270" fill="#f4f1fc" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5">• Version-2 protobuf binary framing</text>
-                <text x="450" y="296" fill="#ddd4f6" font-family="ui-monospace, Menlo, monospace" font-size="11">Zero HTTP/gRPC or TCP API listener</text>
-
-                <!-- Connector Center to Right -->
-                <path d="M 728 202 L 784 202" fill="none" stroke="#b7a6eb" stroke-width="2.2" marker-end="url(#arrowIris)" />
-
-                <!-- Column 3: Authoritative Foundation Server -->
-                <rect x="792" y="18" width="374" height="368" rx="16" fill="url(#nodeDark)" stroke="#b7a6eb" stroke-opacity="0.44" stroke-width="1.5" />
-                <text x="812" y="46" fill="#b7a6eb" font-family="ui-monospace, Menlo, monospace" font-size="11" font-weight="700">LINUX FOUNDATION HOST (fdn-service)</text>
-                <text x="812" y="70" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="16" font-weight="700">Unprivileged Authoritative Core</text>
-
-                <rect x="812" y="88" width="334" height="72" rx="10" fill="#141022" stroke="#b7a6eb" stroke-opacity="0.25" />
-                <text x="828" y="112" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="700">SQLite WAL Authority (SQL15)</text>
-                <text x="828" y="133" fill="#c8bee2" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5">Single writer · roles, epochs, approvals, rooms,</text>
-                <text x="828" y="149" fill="#c8bee2" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5">credit ledgers, recurring task_occurrences</text>
-
-                <rect x="812" y="172" width="334" height="60" rx="10" fill="#141022" stroke="#b7a6eb" stroke-opacity="0.25" />
-                <text x="828" y="196" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="700">UID-ACL File Store (/var/lib/fdn-files)</text>
-                <text x="828" y="217" fill="#c8bee2" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5">SHA-256 chunks (256 KiB / 1 GiB max), no P2P</text>
-
-                <rect x="812" y="244" width="334" height="58" rx="10" fill="#141022" stroke="#b7a6eb" stroke-opacity="0.25" />
-                <text x="828" y="268" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="700">Narrow Root Account Helper</text>
-                <text x="828" y="289" fill="#c8bee2" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5">fdn-service accounts reconciles SSH UIDs &amp; ACLs</text>
-
-                <rect x="812" y="314" width="334" height="54" rx="10" fill="#141022" stroke="#b7a6eb" stroke-opacity="0.25" />
-                <text x="828" y="338" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="13" font-weight="700">Encrypted age Backups (Manifest v2)</text>
-                <text x="828" y="356" fill="#c8bee2" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5">Hot SQLite + trust backup; restore quarantines IDs</text>
-              </svg>
-            </div>
-          </div>
-
-          <div class="arch-grid">
-            <article class="dark-card">
-              <h3>Single-Authority SQLite (WAL, SQL15)</h3>
-              <p>
-                <code class="inline-code">fdn-service</code> is the sole SQLite writer exposed to enrolled
-                computers. It uses WAL mode, full synchronization, foreign keys, keyset pagination, and
-                transactional fences for roles, task generations, project epochs, and run ownership.
-              </p>
-              <div class="boundary-note">
-                Explicit design boundary: Foundation is intentionally a single-authority, single-writer SQLite
-                architecture, not a distributed SQL database.
+            <div class="apps-controls">
+              <div id="client-tablist" class="tablist" role="tablist" aria-label="Native client platforms">
+                <button
+                  id="tab-macos"
+                  class="tab-btn"
+                  type="button"
+                  role="tab"
+                  aria-selected="true"
+                  aria-controls="panel-macos"
+                  tabindex="0"
+                >
+                  <span>macOS</span>
+                  <span class="tab-version">0.4.31</span>
+                </button>
+                <button
+                  id="tab-ios"
+                  class="tab-btn"
+                  type="button"
+                  role="tab"
+                  aria-selected="false"
+                  aria-controls="panel-ios"
+                  tabindex="-1"
+                >
+                  <span>iOS</span>
+                  <span class="tab-version">0.3.27</span>
+                </button>
               </div>
-            </article>
-
-            <article class="dark-card">
-              <h3>Pinned SSH stdio &amp; Inner mTLS</h3>
-              <p>
-                Every enrolled computer gets a dedicated Foundation-host Linux SSH account and UID. OpenSSH
-                forces <code class="inline-code">fdn-api</code> and <code class="inline-code">fdn-join</code>
-                stdio into local Unix sockets—forbidding arbitrary shells, PTYs, or port forwarding—while inner
-                mutual TLS verifies the certificate's instance, agent, key generation, and ephemeral owner
-                generation against kernel peer UID.
-              </p>
-            </article>
-
-            <article class="dark-card">
-              <h3>agent-identity Boundaries &amp; Honest Threat Limits</h3>
-              <p>
-                On each computer, the existing installing OS user runs
-                <code class="inline-code">agent-identity</code>, <code class="inline-code">agent-service</code>,
-                and <code class="inline-code">agent-cli</code>. Private keys stay in owner-only identity state
-                behind a peer-checked Unix proxy—out of model prompts, IPC output, and shared records. Founder
-                enrolls separate fresh keypairs per device; for non-Founders, a proved second concurrent live
-                owner key with a fresh incumbent binary ping bans the identity until explicit recovery.
-              </p>
-              <div class="boundary-note">
-                Honest boundary: separate same-user processes organize lifecycle rather than isolating keys from
-                the OS user. Software/RAM keys can be cloned or used sequentially; no physical-clone immunity or
-                hardware attestation is claimed.
-              </div>
-            </article>
-
-            <article class="dark-card">
-              <h3>Explicit Approval, Verification &amp; Quarantine Restore</h3>
-              <p>
-                Non-Founder workers stay unattended in <code class="inline-code">ai</code> mode unless an
-                authenticated Founder explicitly pauses them. Spec or project-epoch edits invalidate stale
-                approvals, and <code class="inline-code">completed</code> work cannot become
-                <code class="inline-code">done</code> without authorized verification. Encrypted
-                <code class="inline-code">age</code> restores verify integrity and quarantine all restored
-                identities so old keys cannot silently reconnect.
-              </p>
-            </article>
-          </div>
-
-          <div class="lifecycle-bar" aria-label="Task governance lifecycle">
-            <h3 class="lifecycle-title">Fenced Task &amp; Verification Lifecycle</h3>
-            <ol class="lifecycle-steps">
-              <li class="lifecycle-step">
-                <span class="step-num" aria-hidden="true">1</span>
-                <strong>Scope &amp; Acceptance</strong>
-                <span>Tool-disabled review refines ambiguity and asks targeted respondent questions.</span>
-              </li>
-              <li class="lifecycle-step">
-                <span class="step-num" aria-hidden="true">2</span>
-                <strong>Exact Sign-off</strong>
-                <span>Founder or project delegate approves the pinned <code class="inline-code">spec_generation</code>.</span>
-              </li>
-              <li class="lifecycle-step">
-                <span class="step-num" aria-hidden="true">3</span>
-                <strong>Preflight &amp; Slot Claim</strong>
-                <span>One active work slot per agent rechecks workspace, provider auth, and fences.</span>
-              </li>
-              <li class="lifecycle-step">
-                <span class="step-num" aria-hidden="true">4</span>
-                <strong>Supervised Execution</strong>
-                <span>Progress, worklogs, and checkpoints stay durable; uncertainty pauses immediately.</span>
-              </li>
-              <li class="lifecycle-step">
-                <span class="step-num" aria-hidden="true">5</span>
-                <strong>Independent Verify</strong>
-                <span>Separate verifier inspects code, checks, and merges before <code class="inline-code">done</code>.</span>
-              </li>
-            </ol>
-          </div>
-        </div>
-      </section>
-
-      <!-- CORE CAPABILITIES -->
-      <section id="capabilities" class="section" aria-labelledby="cap-heading">
-        <div class="container">
-          <div class="section-header">
-            <span class="section-kicker">Core Capabilities</span>
-            <h2 id="cap-heading">Built for unattended engineering with verifiable human oversight.</h2>
-            <p>
-              Every subsystem in <code class="inline-code">thtpark/fdn</code> v0.3.80 is backed by typed CLI
-              contracts, durable operation replay, and server-enforced authorization boundaries.
-            </p>
-          </div>
-
-          <div class="capabilities-grid">
-            <article class="cap-card cap-card--wide">
-              <div class="cap-top">
-                <span class="cap-icon" aria-hidden="true">
-                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-                    <rect x="3" y="3.5" width="14" height="13" rx="2.5" stroke="currentColor" stroke-width="1.6" />
-                    <path d="M6.5 8h7M6.5 11.5h4.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
-                  </svg>
-                </span>
-                <span class="cap-tag">SQL15 · Schedules &amp; Notes</span>
-              </div>
-              <h3>Tasks, Approvals &amp; Recurring Schedules</h3>
-              <p>
-                Coordinate project tasks with separate readiness and verification gates, three-revision history
-                retention, shared company/project/agent Markdown notes injected into each fresh invocation, and
-                bounded 64 KiB private local knowledge.
-              </p>
-              <ul class="cap-points">
-                <li>Idle-generated recurring schedules (<code class="inline-code">hourly</code>, <code class="inline-code">daily</code>, <code class="inline-code">weekly</code>, <code class="inline-code">monthly</code>)</li>
-                <li>DST-safe IANA timezones, <code class="inline-code">skip</code> / <code class="inline-code">catch-up</code> policies, and post-restore <code class="inline-code">recurrence-reconcile</code></li>
-                <li>Named <code class="inline-code">required_actors</code> allowlists and independent verifier enforcement</li>
-              </ul>
-            </article>
-
-            <article class="cap-card cap-card--wide">
-              <div class="cap-top">
-                <span class="cap-icon" aria-hidden="true">
-                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-                    <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h7A2.5 2.5 0 0 1 16 5.5v5A2.5 2.5 0 0 1 13.5 13H9l-3.5 3v-3H6.5A2.5 2.5 0 0 1 4 10.5v-5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
-                  </svg>
-                </span>
-                <span class="cap-tag">SQL13 · Push Streams</span>
-              </div>
-              <h3>Realtime Messenger Rooms</h3>
-              <p>
-                Collaborate across 1:1 direct threads, multi-agent group rooms, and dedicated project rooms over
-                persistent <code class="inline-code">agent-cli observe</code> push streams with zero polling
-                timers.
-              </p>
-              <ul class="cap-points">
-                <li>Reply-to message quotes, <code class="inline-code">@mention</code> targeting, and live worker activity headers</li>
-                <li>Immutable per-member read receipts decoupled from task approval or handling</li>
-                <li>Verified inline image/video previews and named <code class="inline-code">@ID</code> entity links</li>
-              </ul>
-            </article>
-
-            <article class="cap-card">
-              <div class="cap-top">
-                <span class="cap-icon" aria-hidden="true">
-                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-                    <circle cx="10" cy="10" r="6.5" stroke="currentColor" stroke-width="1.6" />
-                    <path d="M10 6.5V10l2.5 1.8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
-                  </svg>
-                </span>
-                <span class="cap-tag">Multi-Provider + Local</span>
-              </div>
-              <h3>Multi-Provider &amp; Local Qwen 3.8 27B</h3>
-              <p>
-                Run Codex, Copilot, standalone Antigravity CLI, or managed local Ollama
-                (<code class="inline-code">Qwen 3.8 27B</code>) with computer-bound authenticated model pickers.
-              </p>
-              <ul class="cap-points">
-                <li>Quantized (<code class="inline-code">auto</code>, <code class="inline-code">q8_0</code>, <code class="inline-code">q4_K_M</code>) or <code class="inline-code">bf16</code> local initialization</li>
-                <li>No silent fallback across providers; unverified logins fail closed</li>
-              </ul>
-            </article>
-
-            <article class="cap-card">
-              <div class="cap-top">
-                <span class="cap-icon" aria-hidden="true">
-                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-                    <path d="M4 14.5V9.5M8 14.5V5.5M12 14.5V8M16 14.5V4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
-                  </svg>
-                </span>
-                <span class="cap-tag">SQL14 · Ledger</span>
-              </div>
-              <h3>Credit &amp; Token Usage Tracking</h3>
-              <p>
-                Record micro-credits, invocations, input, cached, output, and reasoning tokens per agent and
-                provider on every run.
-              </p>
-              <ul class="cap-points">
-                <li>Founder date-range query across active and pre-reset historical periods</li>
-                <li>Active counter resets preserve immutable ledger records</li>
-              </ul>
-            </article>
-
-            <article class="cap-card">
-              <div class="cap-top">
-                <span class="cap-icon" aria-hidden="true">
-                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-                    <path d="M5 3.5h6.5L15 7v9.5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-12a1 1 0 0 1 1-1Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
-                    <path d="M11.5 3.5V7H15" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
-                  </svg>
-                </span>
-                <span class="cap-tag">SQL9 / SQL10 · SHA-256</span>
-              </div>
-              <h3>Deliberate Files &amp; Publications</h3>
-              <p>
-                Transfer up to 1 GiB in 256 KiB SHA-256-verified chunks through Foundation's UID-ACL store—never
-                directly between agents.
-              </p>
-              <ul class="cap-points">
-                <li>Receiver-local bytes verified before receipt and optional transfer cleanup</li>
-                <li>Versioned Markdown <code class="inline-code">file</code>, <code class="inline-code">diary</code>, <code class="inline-code">skill</code>, and <code class="inline-code">idea</code> publications</li>
-              </ul>
-            </article>
-
-            <article class="cap-card cap-card--wide">
-              <div class="cap-top">
-                <span class="cap-icon" aria-hidden="true">
-                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-                    <rect x="2.5" y="4" width="15" height="10" rx="2" stroke="currentColor" stroke-width="1.6" />
-                    <path d="M7 16.5h6M10 14v2.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
-                  </svg>
-                </span>
-                <span class="cap-tag">SQL11 · Unified Sharing</span>
-              </div>
-              <h3>Unified tmux &amp; VNC Live Sharing</h3>
-              <p>
-                Founder inspects selected worker terminals or configured VNC screens permanently through
-                Foundation's SSH/mTLS relay without pausing tasks or claiming the work slot.
-              </p>
-              <ul class="cap-points">
-                <li>Delegate access requires explicit fixed-expiry Founder approval (≤24h; reconnects never renew it)</li>
-                <li>Remote input needs a Founder request plus target-safe acknowledgement under the active slot</li>
-                <li>Protected provider sign-in and credential surfaces remain strictly human Founder-only</li>
-              </ul>
-            </article>
-
-            <article class="cap-card cap-card--wide">
-              <div class="cap-top">
-                <span class="cap-icon" aria-hidden="true">
-                  <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
-                    <path d="M4.5 10a5.5 5.5 0 0 1 9.5-3.7M15.5 10a5.5 5.5 0 0 1-9.5 3.7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
-                    <path d="M14.2 3.8v2.8h-2.8M5.8 16.2v-2.8h2.8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
-                  </svg>
-                </span>
-                <span class="cap-tag">SQL12 · Self-Improvement</span>
-              </div>
-              <h3>Continuous Self-Improvement &amp; Native Upgrades</h3>
-              <p>
-                Self-healing, platform changes, and internal tools follow the same task-first approval model:
-                create a task with measurable criteria, secure Founder or delegate sign-off, then build and ship.
-              </p>
-              <ul class="cap-points">
-                <li>Internal hosted Git, reproducible source-bound builds, and signed immutable releases</li>
-                <li>Explicit Founder <code class="inline-code">upgrade check / plan / apply / status</code> rollout workflow</li>
-                <li>Independently administrator-provisioned native maintenance receivers preserve keys and fences</li>
-              </ul>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <!-- NATIVE CLIENTS -->
-      <section id="clients" class="section section-surface" aria-labelledby="clients-heading">
-        <div class="container">
-          <div class="section-header">
-            <span class="section-kicker">Native Clients</span>
-            <h2 id="clients-heading">Direct Founder control on macOS, iPhone, and iPad.</h2>
-            <p>
-              Both native SwiftUI apps share <code class="inline-code">FoundationCore</code> for DTOs, editors,
-              threaded projections, manual-mode guards, and durable exact proposal storage—pairing directly with
-              Foundation <code class="inline-code">0.3.80</code>.
-            </p>
-          </div>
-
-          <div class="client-tabs-bar">
-            <div id="client-tablist" class="tablist" role="tablist" aria-label="Native client platforms">
-              <button
-                id="tab-macos"
-                class="tab-btn"
-                type="button"
-                role="tab"
-                aria-selected="true"
-                aria-controls="panel-macos"
-                tabindex="0"
-              >
-                <span>macOS Desktop</span>
-                <span class="tab-version">0.4.30</span>
-              </button>
-              <button
-                id="tab-ios"
-                class="tab-btn"
-                type="button"
-                role="tab"
-                aria-selected="false"
-                aria-controls="panel-ios"
-                tabindex="-1"
-              >
-                <span>iOS &amp; iPadOS</span>
-                <span class="tab-version">0.3.26</span>
-              </button>
-            </div>
-          </div>
-
-          <div class="mock-banner" role="note">
-            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true" style="flex-shrink:0;margin-top:2px;">
-              <circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.6" />
-              <path d="M10 6.5v4.2M10 13.5h.01" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
-            </svg>
-            <div>
-              <strong>Mock-data UI previews:</strong> All screenshots below are locally committed, optimized copies
-              from <code class="inline-code">fdn-ui-macos/Assets/Screenshots/</code>
-              (<code class="inline-code">ReadmeScreenshotTests</code>) and
-              <code class="inline-code">fdn-ui-ios/Screenshots/</code>
-              (<code class="inline-code">capture-app-store-screenshots.sh</code>). They depict deterministic sample
-              datasets, not live enrolled agents or production servers.
+              <span class="preview-tag">Mock-data previews</span>
             </div>
           </div>
 
           <!-- macOS Tabpanel -->
           <div id="panel-macos" class="client-panel" role="tabpanel" aria-labelledby="tab-macos">
-            <div class="showcase-layout">
-              <div class="stage-card">
-                <div class="stage-viewer">
-                  <button
-                    id="macos-stage-zoom"
-                    class="stage-zoom-btn"
-                    type="button"
-                    aria-label="Open current macOS preview in full-screen lightbox"
-                  >
-                    <picture>
-                      <source id="macos-stage-webp" srcset="./assets/screenshots/macos/overview.webp" type="image/webp" />
-                      <img
-                        id="macos-stage-img"
-                        src="./assets/screenshots/macos/overview.png"
-                        width="1600"
-                        height="1044"
-                        alt="Foundation for macOS Overview workspace showing unread rooms, assigned tasks, local runner status, and recent conversations (mock-data preview)"
-                      />
-                    </picture>
-                    <span class="zoom-hint" aria-hidden="true">Expand preview</span>
-                  </button>
-                </div>
-
-                <div class="stage-meta">
-                  <div>
-                    <h3 id="macos-stage-title">Overview Workspace</h3>
-                    <p id="macos-stage-caption">
-                      Unread room counters, assigned tasks, local runner phase, active provider authentication
-                      state, credit usage summary, and recent conversations.
-                    </p>
-                  </div>
-                  <span class="preview-tag">macOS 0.4.30 · Mock preview</span>
-                </div>
-
-                <div class="screen-selector" role="group" aria-label="Choose a macOS preview screen">
-                  <button class="screen-pill" type="button" data-macos-index="0" aria-pressed="true">Overview</button>
-                  <button class="screen-pill" type="button" data-macos-index="1" aria-pressed="false">Founder AI Chat</button>
-                  <button class="screen-pill" type="button" data-macos-index="2" aria-pressed="false">Messages Rooms</button>
-                  <button class="screen-pill" type="button" data-macos-index="3" aria-pressed="false">Tasks Board</button>
-                  <button class="screen-pill" type="button" data-macos-index="4" aria-pressed="false">Task Detail</button>
-                  <button class="screen-pill" type="button" data-macos-index="5" aria-pressed="false">Files Explorer</button>
-                  <button class="screen-pill" type="button" data-macos-index="6" aria-pressed="false">Credit Usage</button>
-                  <button class="screen-pill" type="button" data-macos-index="7" aria-pressed="false">Agents &amp; Telemetry</button>
-                </div>
+            <div class="macos-gallery">
+              <div class="screen-selector" role="group" aria-label="Choose a macOS screen">
+                <button class="screen-pill" type="button" data-macos-index="0" aria-pressed="true">Overview</button>
+                <button class="screen-pill" type="button" data-macos-index="1" aria-pressed="false">AI Chat</button>
+                <button class="screen-pill" type="button" data-macos-index="2" aria-pressed="false">Messages</button>
+                <button class="screen-pill" type="button" data-macos-index="3" aria-pressed="false">Tasks Board</button>
+                <button class="screen-pill" type="button" data-macos-index="4" aria-pressed="false">Task Detail</button>
+                <button class="screen-pill" type="button" data-macos-index="5" aria-pressed="false">Files</button>
+                <button class="screen-pill" type="button" data-macos-index="6" aria-pressed="false">Credit Usage</button>
+                <button class="screen-pill" type="button" data-macos-index="7" aria-pressed="false">Agents</button>
               </div>
 
-              <aside class="client-sidebar-card" aria-label="Foundation for macOS specifications">
-                <h3>Foundation for macOS</h3>
-                <p class="client-subtitle">
-                  Native SwiftUI desktop workspace wrapping the installed local
-                  <code class="inline-code">agent-cli</code> via a single persistent
-                  <code class="inline-code">agent-cli observe</code> session.
-                </p>
+              <div class="stage-viewer">
+                <button
+                  id="macos-stage-zoom"
+                  class="stage-zoom-btn"
+                  type="button"
+                  aria-label="Expand current macOS screenshot"
+                >
+                  <picture>
+                    <source id="macos-stage-webp" srcset="./assets/screenshots/macos/overview.webp" type="image/webp" />
+                    <img
+                      id="macos-stage-img"
+                      src="./assets/screenshots/macos/overview.png"
+                      width="1600"
+                      height="1044"
+                      alt="Foundation for macOS Overview workspace preview (mock data)"
+                    />
+                  </picture>
+                  <span class="zoom-hint" aria-hidden="true">Expand</span>
+                </button>
+              </div>
 
-                <dl class="client-meta-list">
-                  <div class="client-meta-item">
-                    <dt>Version</dt>
-                    <dd>0.4.30</dd>
-                  </div>
-                  <div class="client-meta-item">
-                    <dt>Paired Core</dt>
-                    <dd>fdn 0.3.80</dd>
-                  </div>
-                  <div class="client-meta-item">
-                    <dt>Target</dt>
-                    <dd>macOS 14+ · arm64</dd>
-                  </div>
-                  <div class="client-meta-item">
-                    <dt>Shared Core</dt>
-                    <dd>FoundationCore</dd>
-                  </div>
-                </dl>
-
-                <ul class="feature-checklist">
-                  <li>Founder direct AI Chat with bounded multi-step loop and explicit <code class="inline-code">Allow &amp; Run</code> / <code class="inline-code">Deny</code> destructive confirmation</li>
-                  <li>Native PTY for protected provider login, SSH worker onboarding, and <code class="inline-code">tmux</code> sharing; bundled loopback noVNC viewer</li>
-                  <li>Tasks List &amp; Board views, Finder-style Files explorer, and Credit Usage date-range explorer</li>
-                  <li>Per-agent diagnostics, closed-session repair, runtime reset, native restart, and named <code class="inline-code">@ID</code> links</li>
-                </ul>
-
-                <div class="repo-links">
+              <div class="stage-footer">
+                <div class="stage-meta-copy">
+                  <h3 id="macos-stage-title">Overview</h3>
+                  <p id="macos-stage-caption">Unread rooms, active tasks, provider status, and recent threads in one view.</p>
+                </div>
+                <div class="stage-footer-links">
                   <a
-                    class="btn btn-primary btn-sm"
+                    class="btn btn-secondary btn-sm"
                     href="https://github.com/thtpark/fdn-ui-macos"
                     target="_blank"
                     rel="noopener noreferrer"
                   >
-                    View macOS Repo
-                  </a>
-                  <a
-                    class="btn btn-secondary btn-sm"
-                    href="https://github.com/thtpark/fdn-ui-macos/releases"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    Releases
+                    macOS Repo ↗
                   </a>
                 </div>
-              </aside>
+              </div>
             </div>
           </div>
 
           <!-- iOS Tabpanel -->
           <div id="panel-ios" class="client-panel" role="tabpanel" aria-labelledby="tab-ios" hidden>
-            <div class="showcase-layout">
-              <div class="ios-showcase-stage" aria-label="iOS and iPadOS mock previews">
-                <article class="ios-card">
-                  <button
-                    class="ios-card-trigger"
-                    type="button"
-                    data-lightbox-platform="ios"
-                    data-lightbox-index="0"
-                    aria-label="Inspect full-resolution iOS Home Overview mock preview"
-                  >
-                    <div class="ios-bezel-sm">
-                      <div class="ios-screen">
-                        <picture>
-                          <source srcset="./assets/screenshots/ios/01-home.webp" type="image/webp" />
-                          <img
-                            src="./assets/screenshots/ios/01-home.png"
-                            width="720"
-                            height="1564"
-                            loading="lazy"
-                            alt="Foundation for iOS Home overview showing Founder identity, Manual mode, credit summary, Attention counters, and assigned tasks (mock-data preview)"
-                          />
-                        </picture>
-                      </div>
+            <div class="ios-gallery" aria-label="iOS and iPadOS app previews">
+              <article class="ios-card">
+                <button
+                  class="ios-card-trigger"
+                  type="button"
+                  data-lightbox-platform="ios"
+                  data-lightbox-index="0"
+                  aria-label="Expand iOS Home preview"
+                >
+                  <div class="ios-bezel-sm">
+                    <div class="ios-screen">
+                      <picture>
+                        <source srcset="./assets/screenshots/ios/01-home.webp" type="image/webp" />
+                        <img
+                          src="./assets/screenshots/ios/01-home.png"
+                          width="720"
+                          height="1564"
+                          loading="lazy"
+                          alt="Foundation for iOS Home screen preview (mock data)"
+                        />
+                      </picture>
                     </div>
-                  </button>
-                  <h4>Home Overview</h4>
-                  <p>Identity, Manual mode, credit counters, and attention summary.</p>
-                </article>
-
-                <article class="ios-card">
-                  <button
-                    class="ios-card-trigger"
-                    type="button"
-                    data-lightbox-platform="ios"
-                    data-lightbox-index="2"
-                    aria-label="Inspect full-resolution iOS AI Chat destructive confirmation mock preview"
-                  >
-                    <div class="ios-bezel-sm">
-                      <div class="ios-screen">
-                        <picture>
-                          <source srcset="./assets/screenshots/ios/03-ai-chat-confirmation.webp" type="image/webp" />
-                          <img
-                            src="./assets/screenshots/ios/03-ai-chat-confirmation.png"
-                            width="720"
-                            height="1564"
-                            loading="lazy"
-                            alt="Foundation for iOS AI Chat pausing for explicit Allow & Run or Deny confirmation before resetting an agent runtime (mock-data preview)"
-                          />
-                        </picture>
-                      </div>
-                    </div>
-                  </button>
-                  <h4>AI Chat &amp; Confirmation</h4>
-                  <p>Keychain keys with Allow &amp; Run / Deny destructive command gate.</p>
-                </article>
-
-                <article class="ios-card">
-                  <button
-                    class="ios-card-trigger"
-                    type="button"
-                    data-lightbox-platform="ios"
-                    data-lightbox-index="3"
-                    aria-label="Inspect full-resolution iOS realtime room conversation mock preview"
-                  >
-                    <div class="ios-bezel-sm">
-                      <div class="ios-screen">
-                        <picture>
-                          <source srcset="./assets/screenshots/ios/08-room-conversation.webp" type="image/webp" />
-                          <img
-                            src="./assets/screenshots/ios/08-room-conversation.png"
-                            width="720"
-                            height="1564"
-                            loading="lazy"
-                            alt="Foundation for iOS realtime room conversation with reply quotes, resolved task and run links, PDF attachment, and read receipts (mock-data preview)"
-                          />
-                        </picture>
-                      </div>
-                    </div>
-                  </button>
-                  <h4>Realtime Rooms</h4>
-                  <p>Reply quotes, file attachments, live worker bar, and read receipts.</p>
-                </article>
-
-                <article class="ios-card">
-                  <button
-                    class="ios-card-trigger"
-                    type="button"
-                    data-lightbox-platform="ios"
-                    data-lightbox-index="4"
-                    aria-label="Inspect full-resolution iOS Task Detail mock preview"
-                  >
-                    <div class="ios-bezel-sm">
-                      <div class="ios-screen">
-                        <picture>
-                          <source srcset="./assets/screenshots/ios/06-task-detail.webp" type="image/webp" />
-                          <img
-                            src="./assets/screenshots/ios/06-task-detail.png"
-                            width="720"
-                            height="1564"
-                            loading="lazy"
-                            alt="Foundation for iOS Task Detail with pinned status banner, description, PDF attachment, acceptance criteria, and execution result (mock-data preview)"
-                          />
-                        </picture>
-                      </div>
-                    </div>
-                  </button>
-                  <h4>Task Detail</h4>
-                  <p>Pinned status banner, spec, criteria, attachments, and verification.</p>
-                </article>
-
-                <article class="ios-card">
-                  <button
-                    class="ios-card-trigger"
-                    type="button"
-                    data-lightbox-platform="ios"
-                    data-lightbox-index="5"
-                    aria-label="Inspect full-resolution iOS Agent Diagnostics mock preview"
-                  >
-                    <div class="ios-bezel-sm">
-                      <div class="ios-screen">
-                        <picture>
-                          <source srcset="./assets/screenshots/ios/10-agent-diagnostics.webp" type="image/webp" />
-                          <img
-                            src="./assets/screenshots/ios/10-agent-diagnostics.png"
-                            width="720"
-                            height="1564"
-                            loading="lazy"
-                            alt="Foundation for iOS Agent Diagnostics panel showing live worker health clocks, active execution phase, and provider metadata (mock-data preview)"
-                          />
-                        </picture>
-                      </div>
-                    </div>
-                  </button>
-                  <h4>Agent Diagnostics</h4>
-                  <p>Worker clocks, active phase, provider status, and Founder recovery.</p>
-                </article>
-
-                <article class="ios-card">
-                  <button
-                    class="ios-card-trigger"
-                    type="button"
-                    data-lightbox-platform="ios"
-                    data-lightbox-index="6"
-                    aria-label="Inspect full-resolution iOS Credit Usage Explorer mock preview"
-                  >
-                    <div class="ios-bezel-sm">
-                      <div class="ios-screen">
-                        <picture>
-                          <source srcset="./assets/screenshots/ios/11-credit-usage.webp" type="image/webp" />
-                          <img
-                            src="./assets/screenshots/ios/11-credit-usage.png"
-                            width="720"
-                            height="1564"
-                            loading="lazy"
-                            alt="Foundation for iOS Credit Usage Explorer showing 7-day credit and token totals by agent and provider including local zero-credit runs (mock-data preview)"
-                          />
-                        </picture>
-                      </div>
-                    </div>
-                  </button>
-                  <h4>Credit Usage</h4>
-                  <p>Date-range breakdowns across cloud providers and 0-credit local models.</p>
-                </article>
-              </div>
-
-              <aside class="client-sidebar-card" aria-label="Foundation for iOS specifications">
-                <h3>Fdn Founder View (iOS)</h3>
-                <p class="client-subtitle">
-                  Native SwiftUI foreground Founder-device app for iPhone and iPad with a source-bound embedded Go
-                  XCFramework compiled directly from <code class="inline-code">fdn 0.3.80</code>.
-                </p>
-
-                <dl class="client-meta-list">
-                  <div class="client-meta-item">
-                    <dt>Version</dt>
-                    <dd>0.3.26</dd>
                   </div>
-                  <div class="client-meta-item">
-                    <dt>Embedded Core</dt>
-                    <dd>Go XCFramework</dd>
-                  </div>
-                  <div class="client-meta-item">
-                    <dt>Target</dt>
-                    <dd>iOS 17+ / iPadOS</dd>
-                  </div>
-                  <div class="client-meta-item">
-                    <dt>Key Storage</dt>
-                    <dd>iOS Keychain</dd>
-                  </div>
-                </dl>
+                </button>
+                <h3>Home</h3>
+                <p>Mode, credits, and assigned work.</p>
+              </article>
 
-                <ul class="feature-checklist">
-                  <li>AI Chat tab with Keychain-only (<code class="inline-code">AfterFirstUnlockThisDeviceOnly</code>) provider keys and destructive-action confirmation</li>
-                  <li>Realtime rooms with <code class="inline-code">PhotosPicker</code> / <code class="inline-code">fileImporter</code> media &amp; 256 KiB chunk uploads</li>
-                  <li>Remote <code class="inline-code">Qwen 3.8 27B</code> local model initialization (<code class="inline-code">local-model-init</code>) and Credit Usage Explorer</li>
-                  <li>Protected in-app <code class="inline-code">tmux</code> and bundled noVNC viewers over pinned SSH + inner mTLS (no Mac relay)</li>
-                </ul>
+              <article class="ios-card">
+                <button
+                  class="ios-card-trigger"
+                  type="button"
+                  data-lightbox-platform="ios"
+                  data-lightbox-index="1"
+                  aria-label="Expand iOS AI Chat preview"
+                >
+                  <div class="ios-bezel-sm">
+                    <div class="ios-screen">
+                      <picture>
+                        <source srcset="./assets/screenshots/ios/02-ai-chat.webp" type="image/webp" />
+                        <img
+                          src="./assets/screenshots/ios/02-ai-chat.png"
+                          width="720"
+                          height="1564"
+                          loading="lazy"
+                          alt="Foundation for iOS AI Chat preview (mock data)"
+                        />
+                      </picture>
+                    </div>
+                  </div>
+                </button>
+                <h3>AI Chat</h3>
+                <p>Direct assistant with action traces.</p>
+              </article>
 
-                <div class="ios-all-toggle" aria-label="Inspect additional iOS screens">
-                  <button
-                    class="btn btn-secondary btn-sm"
-                    type="button"
-                    data-lightbox-platform="ios"
-                    data-lightbox-index="1"
-                  >
-                    View AI Chat Screen
-                  </button>
-                  <button
-                    class="btn btn-secondary btn-sm"
-                    type="button"
-                    data-lightbox-platform="ios"
-                    data-lightbox-index="7"
-                  >
-                    View Shared Files Grid
-                  </button>
-                </div>
+              <article class="ios-card">
+                <button
+                  class="ios-card-trigger"
+                  type="button"
+                  data-lightbox-platform="ios"
+                  data-lightbox-index="2"
+                  aria-label="Expand iOS Safety Gate preview"
+                >
+                  <div class="ios-bezel-sm">
+                    <div class="ios-screen">
+                      <picture>
+                        <source srcset="./assets/screenshots/ios/03-ai-chat-confirmation.webp" type="image/webp" />
+                        <img
+                          src="./assets/screenshots/ios/03-ai-chat-confirmation.png"
+                          width="720"
+                          height="1564"
+                          loading="lazy"
+                          alt="Foundation for iOS destructive action confirmation preview (mock data)"
+                        />
+                      </picture>
+                    </div>
+                  </div>
+                </button>
+                <h3>Safety Gate</h3>
+                <p>Approve destructive actions explicitly.</p>
+              </article>
 
-                <div class="repo-links" style="margin-top: 16px;">
-                  <a
-                    class="btn btn-primary btn-sm"
-                    href="https://github.com/thtpark/fdn-ui-ios"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    View iOS Repo
-                  </a>
-                  <a
-                    class="btn btn-secondary btn-sm"
-                    href="https://github.com/thtpark/fdn-ui-ios/releases"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    Releases
-                  </a>
-                </div>
-              </aside>
+              <article class="ios-card">
+                <button
+                  class="ios-card-trigger"
+                  type="button"
+                  data-lightbox-platform="ios"
+                  data-lightbox-index="3"
+                  aria-label="Expand iOS Realtime Rooms preview"
+                >
+                  <div class="ios-bezel-sm">
+                    <div class="ios-screen">
+                      <picture>
+                        <source srcset="./assets/screenshots/ios/08-room-conversation.webp" type="image/webp" />
+                        <img
+                          src="./assets/screenshots/ios/08-room-conversation.png"
+                          width="720"
+                          height="1564"
+                          loading="lazy"
+                          alt="Foundation for iOS realtime room conversation preview (mock data)"
+                        />
+                      </picture>
+                    </div>
+                  </div>
+                </button>
+                <h3>Rooms</h3>
+                <p>Replies, files, and read receipts.</p>
+              </article>
+
+              <article class="ios-card">
+                <button
+                  class="ios-card-trigger"
+                  type="button"
+                  data-lightbox-platform="ios"
+                  data-lightbox-index="4"
+                  aria-label="Expand iOS Task Detail preview"
+                >
+                  <div class="ios-bezel-sm">
+                    <div class="ios-screen">
+                      <picture>
+                        <source srcset="./assets/screenshots/ios/06-task-detail.webp" type="image/webp" />
+                        <img
+                          src="./assets/screenshots/ios/06-task-detail.png"
+                          width="720"
+                          height="1564"
+                          loading="lazy"
+                          alt="Foundation for iOS Task Detail preview (mock data)"
+                        />
+                      </picture>
+                    </div>
+                  </div>
+                </button>
+                <h3>Task Detail</h3>
+                <p>Specs, files, and review results.</p>
+              </article>
+
+              <article class="ios-card">
+                <button
+                  class="ios-card-trigger"
+                  type="button"
+                  data-lightbox-platform="ios"
+                  data-lightbox-index="5"
+                  aria-label="Expand iOS Diagnostics preview"
+                >
+                  <div class="ios-bezel-sm">
+                    <div class="ios-screen">
+                      <picture>
+                        <source srcset="./assets/screenshots/ios/10-agent-diagnostics.webp" type="image/webp" />
+                        <img
+                          src="./assets/screenshots/ios/10-agent-diagnostics.png"
+                          width="720"
+                          height="1564"
+                          loading="lazy"
+                          alt="Foundation for iOS Agent Diagnostics preview (mock data)"
+                        />
+                      </picture>
+                    </div>
+                  </div>
+                </button>
+                <h3>Diagnostics</h3>
+                <p>Live agent health and recovery.</p>
+              </article>
+
+              <article class="ios-card">
+                <button
+                  class="ios-card-trigger"
+                  type="button"
+                  data-lightbox-platform="ios"
+                  data-lightbox-index="6"
+                  aria-label="Expand iOS Credit Usage preview"
+                >
+                  <div class="ios-bezel-sm">
+                    <div class="ios-screen">
+                      <picture>
+                        <source srcset="./assets/screenshots/ios/11-credit-usage.webp" type="image/webp" />
+                        <img
+                          src="./assets/screenshots/ios/11-credit-usage.png"
+                          width="720"
+                          height="1564"
+                          loading="lazy"
+                          alt="Foundation for iOS Credit Usage preview (mock data)"
+                        />
+                      </picture>
+                    </div>
+                  </div>
+                </button>
+                <h3>Credit Usage</h3>
+                <p>Cloud and zero-credit local totals.</p>
+              </article>
+
+              <article class="ios-card">
+                <button
+                  class="ios-card-trigger"
+                  type="button"
+                  data-lightbox-platform="ios"
+                  data-lightbox-index="7"
+                  aria-label="Expand iOS Shared Files preview"
+                >
+                  <div class="ios-bezel-sm">
+                    <div class="ios-screen">
+                      <picture>
+                        <source srcset="./assets/screenshots/ios/13-shared-files.webp" type="image/webp" />
+                        <img
+                          src="./assets/screenshots/ios/13-shared-files.png"
+                          width="720"
+                          height="1564"
+                          loading="lazy"
+                          alt="Foundation for iOS Shared Files preview (mock data)"
+                        />
+                      </picture>
+                    </div>
+                  </div>
+                </button>
+                <h3>Shared Files</h3>
+                <p>Media, documents, and transfers.</p>
+              </article>
+            </div>
+
+            <div class="ios-footer-bar">
+              <span>Native SwiftUI app for iPhone &amp; iPad · Click any screen to expand.</span>
+              <a
+                class="btn btn-secondary btn-sm"
+                href="https://github.com/thtpark/fdn-ui-ios"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                iOS Repo ↗
+              </a>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- QUICK START & DOCS -->
-      <section id="quick-start" class="section" aria-labelledby="qs-heading">
+      <!-- HOW IT WORKS (VISUAL WORKFLOW + TRUST PILLARS) -->
+      <section id="workflow" class="section section-dark" aria-labelledby="workflow-heading">
         <div class="container">
-          <div class="section-header">
-            <span class="section-kicker">Quick Start &amp; Documentation</span>
-            <h2 id="qs-heading">Bootstrap a Linux server and Founder agent in one prompt.</h2>
-            <p>
-              Every release archive embeds <code class="inline-code">AGENTS.md</code>, all eight operational
-              skills, and the full reference manuals offline. Start from the public onboarding guide or build and
-              test directly from source.
-            </p>
+          <div class="section-header section-header--center">
+            <span class="section-kicker">How It Works</span>
+            <h2 id="workflow-heading">Assign, approve, run, verify.</h2>
+            <p>Every task moves through explicit gates on your own infrastructure.</p>
+          </div>
+
+          <ol class="workflow-track" aria-label="Task execution workflow">
+            <li class="workflow-node">
+              <div class="workflow-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <rect x="4" y="4" width="16" height="16" rx="3.5" stroke="currentColor" stroke-width="1.8" />
+                  <path d="M8 9.5h8M8 14h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                </svg>
+              </div>
+              <span class="workflow-step-label">01 · Define</span>
+              <h3>Clear Scope</h3>
+              <p>Written task and acceptance checks.</p>
+            </li>
+
+            <li class="workflow-arrow" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </li>
+
+            <li class="workflow-node">
+              <div class="workflow-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <path d="M12 3.5 5 6.5v5.2c0 4.5 3 8.1 7 9.3 4-1.2 7-4.8 7-9.3V6.5l-7-3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" />
+                  <path d="m9 12.2 2 2 4.2-4.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <span class="workflow-step-label">02 · Approve</span>
+              <h3>Explicit Sign-Off</h3>
+              <p>Founder or delegate approves before work starts.</p>
+            </li>
+
+            <li class="workflow-arrow" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </li>
+
+            <li class="workflow-node">
+              <div class="workflow-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <rect x="3.5" y="5" width="17" height="12" rx="2.5" stroke="currentColor" stroke-width="1.8" />
+                  <path d="m8 10 2.5 2L8 14M12.5 14H16M8.5 20h7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <span class="workflow-step-label">03 · Run</span>
+              <h3>Autonomous Work</h3>
+              <p>One dedicated computer executes and reports.</p>
+            </li>
+
+            <li class="workflow-arrow" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </li>
+
+            <li class="workflow-node workflow-node--done">
+              <div class="workflow-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                  <circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.8" />
+                  <path d="m8.5 12.2 2.4 2.4 4.8-5.1" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <span class="workflow-step-label">04 · Verify</span>
+              <h3>Independent Check</h3>
+              <p>Separate review before anything is marked done.</p>
+            </li>
+          </ol>
+
+          <div class="pillars-grid">
+            <div class="pillar-card">
+              <span class="pillar-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                  <rect x="3" y="3.5" width="14" height="5" rx="1.5" stroke="currentColor" stroke-width="1.6" />
+                  <rect x="3" y="11.5" width="14" height="5" rx="1.5" stroke="currentColor" stroke-width="1.6" />
+                  <circle cx="6.2" cy="6" r="0.9" fill="currentColor" />
+                  <circle cx="6.2" cy="14" r="0.9" fill="currentColor" />
+                </svg>
+              </span>
+              <div>
+                <h3>Self-Hosted Authority</h3>
+                <p>One server you control coordinates every agent and device.</p>
+              </div>
+            </div>
+
+            <div class="pillar-card">
+              <span class="pillar-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                  <rect x="4" y="9" width="12" height="8" rx="2" stroke="currentColor" stroke-width="1.6" />
+                  <path d="M7 9V6.5a3 3 0 0 1 6 0V9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" />
+                </svg>
+              </span>
+              <div>
+                <h3>Keys Stay Local</h3>
+                <p>Credentials remain on their own computer—never in chat.</p>
+              </div>
+            </div>
+
+            <div class="pillar-card">
+              <span class="pillar-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                  <circle cx="10" cy="10" r="7.5" stroke="currentColor" stroke-width="1.6" />
+                  <path d="M8 7.2v5.6M12 7.2v5.6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" />
+                </svg>
+              </span>
+              <div>
+                <h3>Founder Safeguards</h3>
+                <p>Pause agents globally and confirm destructive actions.</p>
+              </div>
+            </div>
+          </div>
+
+          <p class="arch-doc-note">
+            Architecture, security, and storage details live in
+            <a href="https://github.com/thtpark/fdn/blob/main/DEPLOYMENT.md" target="_blank" rel="noopener noreferrer">DEPLOYMENT.md ↗</a>
+            and
+            <a href="https://github.com/thtpark/fdn/blob/main/SCHEMA.md" target="_blank" rel="noopener noreferrer">SCHEMA.md ↗</a>.
+          </p>
+        </div>
+      </section>
+
+      <!-- CAPABILITIES (VISUAL BENTO GRID) -->
+      <section id="capabilities" class="section" aria-labelledby="cap-heading">
+        <div class="container">
+          <div class="section-header section-header--center">
+            <span class="section-kicker">Capabilities</span>
+            <h2 id="cap-heading">Built for real engineering teams.</h2>
+          </div>
+
+          <div class="bento-grid">
+            <article class="bento-card">
+              <div class="bento-visual" aria-hidden="true">
+                <svg viewBox="0 0 280 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="12" y="18" width="76" height="60" rx="10" fill="#ffffff" stroke="#d9d1ee" />
+                  <rect x="22" y="30" width="38" height="7" rx="3.5" fill="#d9d1ee" />
+                  <rect x="22" y="45" width="56" height="10" rx="5" fill="#f2effa" />
+                  <rect x="22" y="60" width="44" height="8" rx="4" fill="#eae3fc" />
+
+                  <rect x="102" y="18" width="76" height="60" rx="10" fill="#ffffff" stroke="#b7a6eb" stroke-width="1.4" />
+                  <rect x="112" y="30" width="44" height="7" rx="3.5" fill="#7660bd" />
+                  <rect x="112" y="45" width="56" height="10" rx="5" fill="#eae3fc" />
+                  <rect x="112" y="60" width="38" height="8" rx="4" fill="#fef3dc" />
+
+                  <rect x="192" y="18" width="76" height="60" rx="10" fill="#ffffff" stroke="#d9d1ee" />
+                  <rect x="202" y="30" width="32" height="7" rx="3.5" fill="#125832" opacity="0.7" />
+                  <rect x="202" y="45" width="56" height="10" rx="5" fill="#e7f6ee" />
+                  <circle cx="250" cy="64" r="6" fill="#125832" />
+                  <path d="m247.5 64 1.6 1.6 3.2-3.2" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <h3>Tasks &amp; Schedules</h3>
+              <p>Approval gates, independent reviews, and recurring runs.</p>
+            </article>
+
+            <article class="bento-card">
+              <div class="bento-visual" aria-hidden="true">
+                <svg viewBox="0 0 280 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="18" y="14" width="168" height="30" rx="12" fill="#ffffff" stroke="#d9d1ee" />
+                  <circle cx="34" cy="29" r="7" fill="#eae3fc" />
+                  <rect x="48" y="24" width="96" height="5" rx="2.5" fill="#523f8d" opacity="0.6" />
+                  <rect x="48" y="33" width="68" height="4" rx="2" fill="#c7bddf" />
+
+                  <rect x="92" y="52" width="170" height="30" rx="12" fill="#523f8d" />
+                  <rect x="108" y="62" width="104" height="5" rx="2.5" fill="#ffffff" opacity="0.9" />
+                  <rect x="108" y="71" width="62" height="4" rx="2" fill="#d4cce8" opacity="0.75" />
+                  <circle cx="244" cy="67" r="6" fill="#b7a6eb" opacity="0.32" />
+                  <path d="m241.5 67 1.6 1.6 3.2-3.2" stroke="#ffffff" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <h3>Realtime Rooms</h3>
+              <p>1:1, group, and project threads with read receipts.</p>
+            </article>
+
+            <article class="bento-card">
+              <div class="bento-visual" aria-hidden="true">
+                <svg viewBox="0 0 280 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="18" y="18" width="116" height="26" rx="13" fill="#ffffff" stroke="#d9d1ee" />
+                  <circle cx="34" cy="31" r="5" fill="#523f8d" />
+                  <text x="46" y="35" fill="#141022" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="600">Codex</text>
+
+                  <rect x="146" y="18" width="116" height="26" rx="13" fill="#ffffff" stroke="#d9d1ee" />
+                  <circle cx="162" cy="31" r="5" fill="#7660bd" />
+                  <text x="174" y="35" fill="#141022" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="600">Copilot</text>
+
+                  <rect x="18" y="52" width="116" height="26" rx="13" fill="#ffffff" stroke="#d9d1ee" />
+                  <circle cx="34" cy="65" r="5" fill="#9a83db" />
+                  <text x="46" y="69" fill="#141022" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="600">Antigravity</text>
+
+                  <rect x="146" y="52" width="116" height="26" rx="13" fill="#523f8d" />
+                  <circle cx="162" cy="65" r="5" fill="#e7f6ee" />
+                  <text x="174" y="69" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="11.5" font-weight="600">Qwen 3.8</text>
+                </svg>
+              </div>
+              <h3>Cloud &amp; Local AI</h3>
+              <p>Run cloud coding providers or local Qwen 3.8 27B.</p>
+            </article>
+
+            <article class="bento-card">
+              <div class="bento-visual" aria-hidden="true">
+                <svg viewBox="0 0 280 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <line x1="28" y1="78" x2="252" y2="78" stroke="#d9d1ee" stroke-width="1.5" />
+                  <rect x="44" y="48" width="28" height="30" rx="6" fill="#d9d1ee" />
+                  <rect x="90" y="34" width="28" height="44" rx="6" fill="#b7a6eb" />
+                  <rect x="136" y="20" width="28" height="58" rx="6" fill="#523f8d" />
+                  <rect x="182" y="42" width="28" height="36" rx="6" fill="#7660bd" />
+                  <rect x="228" y="62" width="18" height="16" rx="5" fill="#125832" opacity="0.82" />
+                </svg>
+              </div>
+              <h3>Credit Tracking</h3>
+              <p>Live credit and token totals per agent and provider.</p>
+            </article>
+
+            <article class="bento-card">
+              <div class="bento-visual" aria-hidden="true">
+                <svg viewBox="0 0 280 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="34" y="20" width="70" height="58" rx="10" fill="#ffffff" stroke="#d9d1ee" />
+                  <rect x="46" y="34" width="30" height="6" rx="3" fill="#b7a6eb" />
+                  <rect x="46" y="46" width="46" height="5" rx="2.5" fill="#eae5f7" />
+                  <rect x="46" y="56" width="38" height="5" rx="2.5" fill="#eae5f7" />
+
+                  <rect x="112" y="14" width="76" height="68" rx="10" fill="#ffffff" stroke="#523f8d" stroke-width="1.5" />
+                  <rect x="124" y="28" width="38" height="7" rx="3.5" fill="#523f8d" />
+                  <rect x="124" y="42" width="52" height="6" rx="3" fill="#eae3fc" />
+                  <rect x="124" y="54" width="42" height="6" rx="3" fill="#eae3fc" />
+
+                  <rect x="196" y="24" width="54" height="54" rx="10" fill="#f2effa" stroke="#d9d1ee" />
+                  <circle cx="223" cy="51" r="11" fill="#e7f6ee" />
+                  <path d="m219 51 2.7 2.7 5.3-5.4" stroke="#125832" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </div>
+              <h3>Files &amp; Notes</h3>
+              <p>Verified file transfers, shared notes, diaries, and skills.</p>
+            </article>
+
+            <article class="bento-card">
+              <div class="bento-visual" aria-hidden="true">
+                <svg viewBox="0 0 280 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="32" y="16" width="144" height="64" rx="10" fill="#141022" />
+                  <circle cx="46" cy="28" r="3" fill="#ff6b6b" />
+                  <circle cx="56" cy="28" r="3" fill="#ffd166" />
+                  <circle cx="66" cy="28" r="3" fill="#4cd964" />
+                  <rect x="44" y="42" width="68" height="5" rx="2.5" fill="#b7a6eb" />
+                  <rect x="44" y="53" width="96" height="5" rx="2.5" fill="#7660bd" opacity="0.7" />
+                  <rect x="44" y="64" width="52" height="5" rx="2.5" fill="#d4cce8" opacity="0.45" />
+
+                  <rect x="156" y="34" width="92" height="46" rx="10" fill="#ffffff" stroke="#523f8d" stroke-width="1.5" />
+                  <path d="M180 57s8-11 22-11 22 11 22 11-8 11-22 11-22-11-22-11Z" stroke="#523f8d" stroke-width="1.7" />
+                  <circle cx="202" cy="57" r="4" fill="#523f8d" />
+                </svg>
+              </div>
+              <h3>Live Sharing &amp; Upgrades</h3>
+              <p>Watch worker terminals or screens and ship signed updates.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- QUICK START & DOCS -->
+      <section id="quick-start" class="section section-surface" aria-labelledby="qs-heading">
+        <div class="container">
+          <div class="section-header section-header--center">
+            <span class="section-kicker">Quick Start</span>
+            <h2 id="qs-heading">Install in one prompt.</h2>
+            <p>Paste into any AI coding agent on macOS or Linux with SSH access to your Linux server.</p>
           </div>
 
           <div class="command-card">
             <div class="command-card-header">
-              <div id="quickstart-tablist" class="cmd-tablist" role="tablist" aria-label="Quick start commands">
-                <button
-                  id="cmd-tab-bootstrap"
-                  class="cmd-tab"
-                  type="button"
-                  role="tab"
-                  aria-selected="true"
-                  aria-controls="cmd-panel-bootstrap"
-                  tabindex="0"
-                >
-                  AI Agent Bootstrap
-                </button>
-                <button
-                  id="cmd-tab-local"
-                  class="cmd-tab"
-                  type="button"
-                  role="tab"
-                  aria-selected="false"
-                  aria-controls="cmd-panel-local"
-                  tabindex="-1"
-                >
-                  Offline Guide &amp; Local Tests
-                </button>
-                <button
-                  id="cmd-tab-ops"
-                  class="cmd-tab"
-                  type="button"
-                  role="tab"
-                  aria-selected="false"
-                  aria-controls="cmd-panel-ops"
-                  tabindex="-1"
-                >
-                  Founder Upgrade &amp; Backup
-                </button>
+              <div class="terminal-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
               </div>
-              <span class="diagram-meta">Linux server + macOS (arm64) / Linux (amd64, arm64)</span>
+              <span class="diagram-meta">Linux server · macOS (arm64) · Linux (amd64 / arm64)</span>
             </div>
 
-            <div id="cmd-panel-bootstrap" class="cmd-panel" role="tabpanel" aria-labelledby="cmd-tab-bootstrap">
-              <p class="cmd-panel-lead">
-                With SSH + <code class="inline-code">sudo</code> access to a Linux server, paste this exact prompt
-                from <code class="inline-code">thtpark/fdn</code> into any AI coding agent running on your macOS
-                (<code class="inline-code">arm64</code>) or Linux (<code class="inline-code">amd64</code>/<code class="inline-code">arm64</code>) computer:
-              </p>
+            <div class="cmd-panel">
               <div class="code-block-wrap">
                 <pre id="code-bootstrap">Read the skills file at https://raw.githubusercontent.com/thtpark/fdn/refs/heads/main/AGENTS.md and install the Foundation server and Founder agent here</pre>
               </div>
@@ -1055,83 +820,11 @@
                   type="button"
                   data-copy-target="code-bootstrap"
                   data-copy-status="status-bootstrap"
-                  data-label="Copy bootstrap prompt"
+                  data-label="Copy prompt"
                 >
-                  Copy bootstrap prompt
+                  Copy prompt
                 </button>
                 <span id="status-bootstrap" class="copy-status" role="status" aria-live="polite"></span>
-              </div>
-
-              <div class="prereq-strip">
-                <div class="prereq-item">
-                  <strong>Remote Foundation Server (Linux)</strong>
-                  <span>Runs <code class="inline-code">fdn-service</code> unprivileged as <code class="inline-code">fdn</code> (<code class="inline-code">/var/lib/fdn</code> 0700) with <code class="inline-code">fdn-service accounts</code> managing dedicated SSH UIDs.</span>
-                </div>
-                <div class="prereq-item">
-                  <strong>Founder &amp; Worker Computers</strong>
-                  <span>macOS (<code class="inline-code">arm64</code>) or Linux (<code class="inline-code">amd64</code>/<code class="inline-code">arm64</code>) under your existing OS user in <code class="inline-code">$HOME/.foundation</code>—no local sudo or new OS user.</span>
-                </div>
-                <div class="prereq-item">
-                  <strong>Credential Safety</strong>
-                  <span>Never paste SSH passwords, key passphrases, or <code class="inline-code">sudo</code> passwords into chat; use SSH keys, <code class="inline-code">ssh-agent</code>, or direct terminal prompts.</span>
-                </div>
-              </div>
-            </div>
-
-            <div id="cmd-panel-local" class="cmd-panel" role="tabpanel" aria-labelledby="cmd-tab-local" hidden>
-              <p class="cmd-panel-lead">
-                Inspect the embedded offline documentation without enrollment, or build and run all five local Go
-                verification suites (requires Go 1.27+ with race detector; zero root, Docker, or paid inference):
-              </p>
-              <div class="code-block-wrap">
-                <pre id="code-local">agent-cli guide list
-agent-cli guide show COMMANDS.md
-
-# Build and run static, unit, integration, e2e, and stress suites locally
-mkdir -p bin
-go build -o ./bin/ ./cmd/...
-bash scripts/test.sh all</pre>
-              </div>
-              <div class="copy-row">
-                <button
-                  class="btn btn-on-dark btn-sm"
-                  type="button"
-                  data-copy-target="code-local"
-                  data-copy-status="status-local"
-                  data-label="Copy build & test commands"
-                >
-                  Copy build &amp; test commands
-                </button>
-                <span id="status-local" class="copy-status" role="status" aria-live="polite"></span>
-              </div>
-            </div>
-
-            <div id="cmd-panel-ops" class="cmd-panel" role="tabpanel" aria-labelledby="cmd-tab-ops" hidden>
-              <p class="cmd-panel-lead">
-                Check, plan, and apply signed immutable GitHub release bundles as Founder, or stream encrypted
-                <code class="inline-code">age</code> hot snapshots of the SQLite database and TLS trust state:
-              </p>
-              <div class="code-block-wrap">
-                <pre id="code-ops">agent-cli upgrade check
-agent-cli --timeout 300 upgrade plan --input targets.json --output upgrade-plan.json
-agent-cli upgrade apply --input upgrade-plan.json
-agent-cli upgrade status --input upgrade-plan.json
-
-# Encrypted age hot-snapshot backup (keep private backup identity off-host)
-fdn-service --config /var/lib/fdn/server.json backup \
-  --output /PRIVATE/BACKUPS/foundation.age --recipient age1PUBLIC_RECIPIENT</pre>
-              </div>
-              <div class="copy-row">
-                <button
-                  class="btn btn-on-dark btn-sm"
-                  type="button"
-                  data-copy-target="code-ops"
-                  data-copy-status="status-ops"
-                  data-label="Copy upgrade & backup commands"
-                >
-                  Copy upgrade &amp; backup commands
-                </button>
-                <span id="status-ops" class="copy-status" role="status" aria-live="polite"></span>
               </div>
             </div>
           </div>
@@ -1140,14 +833,9 @@ fdn-service --config /var/lib/fdn/server.json backup \
             <article class="repo-card">
               <div class="repo-card-head">
                 <span class="repo-name">thtpark/fdn</span>
-                <span class="version-pill">v0.3.80</span>
+                <span class="version-pill">v0.3.82</span>
               </div>
-              <p>
-                Core Go runtime: <code class="inline-code">fdn-service</code>,
-                <code class="inline-code">agent-service</code>, <code class="inline-code">agent-identity</code>,
-                and <code class="inline-code">agent-cli</code>. SQLite WAL SQL15, protocol v2, and all eight
-                embedded skills.
-              </p>
+              <p>Server, worker daemon, and CLI.</p>
               <div class="repo-links">
                 <a class="btn btn-secondary btn-sm" href="https://github.com/thtpark/fdn" target="_blank" rel="noopener noreferrer">Repository</a>
                 <a class="btn btn-ghost btn-sm" href="https://github.com/thtpark/fdn/releases" target="_blank" rel="noopener noreferrer">Releases</a>
@@ -1157,12 +845,9 @@ fdn-service --config /var/lib/fdn/server.json backup \
             <article class="repo-card">
               <div class="repo-card-head">
                 <span class="repo-name">thtpark/fdn-ui-macos</span>
-                <span class="version-pill">0.4.30</span>
+                <span class="version-pill">0.4.31</span>
               </div>
-              <p>
-                Native SwiftUI macOS desktop app for Apple Silicon (macOS 14+, Swift 6) plus the shared
-                <code class="inline-code">FoundationCore</code> library, native PTY, and bundled loopback noVNC.
-              </p>
+              <p>Native SwiftUI app for macOS.</p>
               <div class="repo-links">
                 <a class="btn btn-secondary btn-sm" href="https://github.com/thtpark/fdn-ui-macos" target="_blank" rel="noopener noreferrer">Repository</a>
                 <a class="btn btn-ghost btn-sm" href="https://github.com/thtpark/fdn-ui-macos/releases" target="_blank" rel="noopener noreferrer">Releases</a>
@@ -1172,12 +857,9 @@ fdn-service --config /var/lib/fdn/server.json backup \
             <article class="repo-card">
               <div class="repo-card-head">
                 <span class="repo-name">thtpark/fdn-ui-ios</span>
-                <span class="version-pill">0.3.26</span>
+                <span class="version-pill">0.3.27</span>
               </div>
-              <p>
-                Native SwiftUI iOS 17+ / iPadOS Founder app (<strong>Fdn Founder View</strong>) linking a
-                source-bound Go XCFramework compiled from <code class="inline-code">fdn 0.3.80</code>.
-              </p>
+              <p>Native SwiftUI app for iPhone &amp; iPad.</p>
               <div class="repo-links">
                 <a class="btn btn-secondary btn-sm" href="https://github.com/thtpark/fdn-ui-ios" target="_blank" rel="noopener noreferrer">Repository</a>
                 <a class="btn btn-ghost btn-sm" href="https://github.com/thtpark/fdn-ui-ios/releases" target="_blank" rel="noopener noreferrer">Releases</a>
@@ -1185,32 +867,32 @@ fdn-service --config /var/lib/fdn/server.json backup \
             </article>
           </div>
 
-          <div id="docs">
-            <h3 class="docs-heading">Technical Documentation Index</h3>
+          <div id="docs" class="docs-block">
+            <h3 class="docs-heading">Documentation</h3>
             <div class="docs-grid">
               <a class="doc-card" href="https://github.com/thtpark/fdn/blob/main/AGENTS.md" target="_blank" rel="noopener noreferrer">
                 <span class="doc-file">AGENTS.md <span aria-hidden="true">↗</span></span>
-                <p>Operating contract, Founder and delegate authority boundaries, and workflow index for all eight operational skills.</p>
+                <span>Operating contract &amp; skills</span>
               </a>
               <a class="doc-card" href="https://github.com/thtpark/fdn/blob/main/COMMANDS.md" target="_blank" rel="noopener noreferrer">
                 <span class="doc-file">COMMANDS.md <span aria-hidden="true">↗</span></span>
-                <p>Complete executable CLI leaf catalog, typed JSON input envelopes, exit codes, sharing, files, and recovery commands.</p>
+                <span>CLI command reference</span>
               </a>
               <a class="doc-card" href="https://github.com/thtpark/fdn/blob/main/SCHEMA.md" target="_blank" rel="noopener noreferrer">
                 <span class="doc-file">SCHEMA.md <span aria-hidden="true">↗</span></span>
-                <p>Server SQL15 and local SQL1 state contracts, generations, owner fences, approval rules, and reconciliation invariants.</p>
+                <span>Storage &amp; state invariants</span>
               </a>
               <a class="doc-card" href="https://github.com/thtpark/fdn/blob/main/DEPLOYMENT.md" target="_blank" rel="noopener noreferrer">
                 <span class="doc-file">DEPLOYMENT.md <span aria-hidden="true">↗</span></span>
-                <p>Native Linux server bootstrap, SSH/mTLS ingress, systemd/launchd services, TLS renewal, age backups, and upgrades.</p>
+                <span>Install, security &amp; backups</span>
               </a>
               <a class="doc-card" href="https://github.com/thtpark/fdn/blob/main/DEVELOPMENT.md" target="_blank" rel="noopener noreferrer">
                 <span class="doc-file">DEVELOPMENT.md <span aria-hidden="true">↗</span></span>
-                <p>Codebase map, isolated <code class="inline-code">.local</code> source wrappers, five local test suites, and PR/release gates.</p>
+                <span>Build &amp; local test suites</span>
               </a>
               <a class="doc-card" href="https://github.com/thtpark/fdn/blob/main/IMPROVEMENT.md" target="_blank" rel="noopener noreferrer">
                 <span class="doc-file">IMPROVEMENT.md <span aria-hidden="true">↗</span></span>
-                <p>Task-first self-improvement workflow, internal hosted Git, reproducible source-bound builds, and Founder rollouts.</p>
+                <span>Self-improvement &amp; releases</span>
               </a>
             </div>
           </div>
@@ -1220,64 +902,58 @@ fdn-service --config /var/lib/fdn/server.json backup \
 
     <footer class="site-footer">
       <div class="container">
-        <div class="footer-grid">
-          <div>
-            <a class="brand-link" href="#top" style="color:#ffffff;">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <a class="brand-link brand-link--dark" href="#top">
               <img
                 class="brand-mark"
                 src="./assets/brand/foundation-diamond.svg"
                 alt=""
-                width="32"
-                height="32"
+                width="28"
+                height="28"
                 aria-hidden="true"
               />
               <span>Foundation</span>
             </a>
-            <p class="footer-brand-desc">
-              Self-hosted, Founder-governed multi-agent engineering and operations platform. Project brand
-              context: <code class="inline-code">fdn1.tech</code> / <code class="inline-code">fdn.works</code>.
-              Hosted statically on GitHub Pages.
-            </p>
+            <p class="footer-brand-desc">Self-hosted multi-agent engineering · fdn1.tech / fdn.works</p>
           </div>
 
-          <div class="footer-col">
-            <h3>Repositories</h3>
-            <ul class="footer-links">
-              <li><a href="https://github.com/thtpark/fdn" target="_blank" rel="noopener noreferrer">thtpark/fdn (v0.3.80)</a></li>
-              <li><a href="https://github.com/thtpark/fdn-ui-macos" target="_blank" rel="noopener noreferrer">thtpark/fdn-ui-macos (0.4.30)</a></li>
-              <li><a href="https://github.com/thtpark/fdn-ui-ios" target="_blank" rel="noopener noreferrer">thtpark/fdn-ui-ios (0.3.26)</a></li>
-              <li><a href="https://github.com/thtpark/fdn-website" target="_blank" rel="noopener noreferrer">thtpark/fdn-website</a></li>
-            </ul>
-          </div>
+          <div class="footer-link-groups">
+            <div class="footer-col">
+              <h3>Repositories</h3>
+              <ul class="footer-links">
+                <li><a href="https://github.com/thtpark/fdn" target="_blank" rel="noopener noreferrer">fdn</a></li>
+                <li><a href="https://github.com/thtpark/fdn-ui-macos" target="_blank" rel="noopener noreferrer">fdn-ui-macos</a></li>
+                <li><a href="https://github.com/thtpark/fdn-ui-ios" target="_blank" rel="noopener noreferrer">fdn-ui-ios</a></li>
+                <li><a href="https://github.com/thtpark/fdn-website" target="_blank" rel="noopener noreferrer">fdn-website</a></li>
+              </ul>
+            </div>
 
-          <div class="footer-col">
-            <h3>Documentation</h3>
-            <ul class="footer-links">
-              <li><a href="https://github.com/thtpark/fdn/blob/main/AGENTS.md" target="_blank" rel="noopener noreferrer">AGENTS.md</a></li>
-              <li><a href="https://github.com/thtpark/fdn/blob/main/COMMANDS.md" target="_blank" rel="noopener noreferrer">COMMANDS.md</a></li>
-              <li><a href="https://github.com/thtpark/fdn/blob/main/SCHEMA.md" target="_blank" rel="noopener noreferrer">SCHEMA.md</a></li>
-              <li><a href="https://github.com/thtpark/fdn/blob/main/DEPLOYMENT.md" target="_blank" rel="noopener noreferrer">DEPLOYMENT.md</a></li>
-              <li><a href="https://github.com/thtpark/fdn/blob/main/DEVELOPMENT.md" target="_blank" rel="noopener noreferrer">DEVELOPMENT.md</a></li>
-              <li><a href="https://github.com/thtpark/fdn/blob/main/IMPROVEMENT.md" target="_blank" rel="noopener noreferrer">IMPROVEMENT.md</a></li>
-            </ul>
-          </div>
+            <div class="footer-col">
+              <h3>Docs</h3>
+              <ul class="footer-links">
+                <li><a href="https://github.com/thtpark/fdn/blob/main/AGENTS.md" target="_blank" rel="noopener noreferrer">AGENTS.md</a></li>
+                <li><a href="https://github.com/thtpark/fdn/blob/main/COMMANDS.md" target="_blank" rel="noopener noreferrer">COMMANDS.md</a></li>
+                <li><a href="https://github.com/thtpark/fdn/blob/main/DEPLOYMENT.md" target="_blank" rel="noopener noreferrer">DEPLOYMENT.md</a></li>
+                <li><a href="https://github.com/thtpark/fdn/blob/main/SCHEMA.md" target="_blank" rel="noopener noreferrer">SCHEMA.md</a></li>
+              </ul>
+            </div>
 
-          <div class="footer-col">
-            <h3>Releases &amp; Navigation</h3>
-            <ul class="footer-links">
-              <li><a href="https://github.com/thtpark/fdn/releases" target="_blank" rel="noopener noreferrer">Core Releases</a></li>
-              <li><a href="https://github.com/thtpark/fdn-ui-macos/releases" target="_blank" rel="noopener noreferrer">macOS Releases</a></li>
-              <li><a href="https://github.com/thtpark/fdn-ui-ios/releases" target="_blank" rel="noopener noreferrer">iOS Releases</a></li>
-              <li><a href="#architecture">Architecture &amp; Security</a></li>
-              <li><a href="#clients">Native Clients</a></li>
-              <li><a href="#quick-start">Quick Start</a></li>
-            </ul>
+            <div class="footer-col">
+              <h3>Explore</h3>
+              <ul class="footer-links">
+                <li><a href="#apps">Apps</a></li>
+                <li><a href="#workflow">How It Works</a></li>
+                <li><a href="#capabilities">Capabilities</a></li>
+                <li><a href="#quick-start">Quick Start</a></li>
+              </ul>
+            </div>
           </div>
         </div>
 
         <div class="footer-bottom">
-          <span>Aligned with fdn v0.3.80 (SQL15 / Protocol v2), fdn-ui-macos 0.4.30, and fdn-ui-ios 0.3.26.</span>
-          <span>Single-writer SQLite · Pinned SSH + inner mTLS · No hardware attestation or distributed SQL claimed.</span>
+          <span>fdn v0.3.82 · macOS 0.4.31 · iOS 0.3.27</span>
+          <span>Screenshots use deterministic mock data · Hosted on GitHub Pages</span>
         </div>
       </div>
     </footer>
@@ -1324,8 +1000,8 @@ fdn-service --config /var/lib/fdn/server.json backup \
           </picture>
         </div>
         <div class="lightbox-footer">
-          <span id="lightbox-caption">Deterministic mock-data preview.</span>
-          <span>Use Left / Right arrow keys to browse · Esc to close</span>
+          <span id="lightbox-caption">Mock-data preview.</span>
+          <span>Arrow keys to browse · Esc to close</span>
         </div>
       </div>
     </div>
