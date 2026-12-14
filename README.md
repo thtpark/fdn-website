@@ -6,11 +6,11 @@ Public static website for **Foundation**, hosted on GitHub Pages at `https://tht
 
 Site content, versions, quick-start onboarding command, documentation links, and locally optimized UI previews track the latest `main` branches of:
 
-- [`thtpark/fdn`](https://github.com/thtpark/fdn) (`v0.3.82` — self-hosted Go coordination server, worker daemon, and CLI)
-- [`thtpark/fdn-ui-macos`](https://github.com/thtpark/fdn-ui-macos) (`0.4.31` — native SwiftUI macOS desktop app)
-- [`thtpark/fdn-ui-ios`](https://github.com/thtpark/fdn-ui-ios) (`0.3.27` — native SwiftUI iOS and iPadOS Founder app)
+- [`thtpark/fdn`](https://github.com/thtpark/fdn) (`v0.3.84` — self-hosted Go coordination server, worker daemon, and CLI, Apache License 2.0)
+- [`thtpark/fdn-ui-macos`](https://github.com/thtpark/fdn-ui-macos) (`0.4.32` — native SwiftUI macOS desktop app with Tasks Focus/Board/List and pinned Founder AI assistant, Apache License 2.0)
+- [`thtpark/fdn-ui-ios`](https://github.com/thtpark/fdn-ui-ios) (`0.3.28` — native SwiftUI iOS and iPadOS Founder app with simplified 4-tab navigation and Focus/Board/List tasks, Apache License 2.0)
 
-The front page focuses on concise copy and app visuals while linking directly to `AGENTS.md`, `COMMANDS.md`, `SCHEMA.md`, `DEPLOYMENT.md`, `DEVELOPMENT.md`, and `IMPROVEMENT.md` in `thtpark/fdn` for full protocol, storage, and security documentation. All screenshots under `site/assets/screenshots/` are optimized local copies from `fdn-ui-macos/Assets/Screenshots/` and `fdn-ui-ios/Screenshots/` and are labelled on the site as deterministic mock-data previews.
+The front page focuses on concise positioning, The Foundation Philosophy (`MANIFESTO.md`), and app visuals while linking directly to `AGENTS.md`, `COMMANDS.md`, `SCHEMA.md`, `DEPLOYMENT.md`, `DEVELOPMENT.md`, `IMPROVEMENT.md`, `MANIFESTO.md`, and `LICENSE` in `thtpark/fdn` for full protocol, storage, and security documentation. All screenshots under `site/assets/screenshots/` are optimized local copies from `fdn-ui-macos/Assets/Screenshots/` and `fdn-ui-ios/Screenshots/` and are labelled on the site as deterministic mock-data previews.
 
 ## Repository layout
 

@@ -4,75 +4,75 @@
   const MACOS_SCREENS = [
     {
       id: "overview",
-      label: "Overview",
-      title: "Overview",
-      caption: "Unread rooms, active tasks, provider status, and recent threads in one view.",
+      label: "Tasks Focus",
+      title: "Tasks Focus",
+      caption: "Awaiting verification queue, pending mentions, assigned work, and split review detail in one place.",
       webp: "./assets/screenshots/macos/overview.webp",
       png: "./assets/screenshots/macos/overview.png",
       width: 1600,
-      height: 1044,
-      alt: "Foundation for macOS Overview workspace preview (mock data)"
+      height: 1087,
+      alt: "Foundation for macOS Tasks Focus workspace with split review detail preview (mock data)"
     },
     {
       id: "founder-chat",
-      label: "AI Chat",
-      title: "Founder AI Chat",
-      caption: "Direct AI assistant with model selection and explicit confirmation for destructive actions.",
+      label: "AI Assistant",
+      title: "Founder AI Assistant",
+      caption: "Pinned inside Messages with model selection, executed actions, and explicit destructive confirmation.",
       webp: "./assets/screenshots/macos/founder-chat.webp",
       png: "./assets/screenshots/macos/founder-chat.png",
       width: 1600,
-      height: 1065,
-      alt: "Foundation for macOS Founder AI Chat with destructive action confirmation preview (mock data)"
+      height: 1006,
+      alt: "Foundation for macOS Founder AI Assistant with destructive action confirmation preview (mock data)"
     },
     {
       id: "messages",
       label: "Messages",
-      title: "Realtime Rooms",
-      caption: "1:1, group, and project threads with reply quotes, media previews, and read receipts.",
+      title: "Realtime Messages",
+      caption: "1:1, group, and project rooms with inline charts, reply quotes, attachments, and read receipts.",
       webp: "./assets/screenshots/macos/messages.webp",
       png: "./assets/screenshots/macos/messages.png",
       width: 1600,
       height: 1087,
-      alt: "Foundation for macOS realtime Messages room preview (mock data)"
+      alt: "Foundation for macOS realtime Messages project room preview (mock data)"
     },
     {
       id: "tasks-board",
       label: "Tasks Board",
       title: "Tasks Board",
-      caption: "Track work from Backlog and To Do through Awaiting Verification and Done.",
+      caption: "Track every assignment across Backlog, To Do, In Progress, Awaiting Verification, and Done.",
       webp: "./assets/screenshots/macos/tasks-board.webp",
       png: "./assets/screenshots/macos/tasks-board.png",
       width: 1600,
-      height: 1001,
+      height: 1022,
       alt: "Foundation for macOS Tasks Board lanes preview (mock data)"
     },
     {
       id: "task-detail",
-      label: "Task Detail",
-      title: "Task Detail",
-      caption: "Specifications, acceptance criteria, attached files, and full activity timeline side by side.",
+      label: "Tasks List",
+      title: "Tasks List & Detail",
+      caption: "Searchable issue list beside acceptance criteria, pinned skills, verified results, and activity.",
       webp: "./assets/screenshots/macos/task-detail.webp",
       png: "./assets/screenshots/macos/task-detail.png",
       width: 1600,
-      height: 1268,
-      alt: "Foundation for macOS split Task Detail preview (mock data)"
+      height: 1258,
+      alt: "Foundation for macOS Tasks List and split detail preview (mock data)"
     },
     {
       id: "files",
-      label: "Files",
-      title: "Shared Files",
-      caption: "Browse team files, inline media thumbnails, publications, and direct transfers.",
+      label: "Library",
+      title: "Library & Shared Files",
+      caption: "Shared files, notes, publications, activity, and local-only private knowledge in one Finder-style workspace.",
       webp: "./assets/screenshots/macos/files.webp",
       png: "./assets/screenshots/macos/files.png",
       width: 1600,
-      height: 1001,
-      alt: "Foundation for macOS Finder-style Shared Files workspace preview (mock data)"
+      height: 947,
+      alt: "Foundation for macOS Library and Finder-style Files workspace preview (mock data)"
     },
     {
       id: "credit-usage",
       label: "Credit Usage",
       title: "Credit Usage",
-      caption: "Inspect credit and token totals across date ranges, agents, and providers.",
+      caption: "Inspect credit and token totals across date ranges, agents, and cloud or local providers.",
       webp: "./assets/screenshots/macos/credit-usage.webp",
       png: "./assets/screenshots/macos/credit-usage.png",
       width: 1600,
@@ -83,7 +83,7 @@
       id: "agents",
       label: "Agents",
       title: "Agents & Controls",
-      caption: "Pause or resume agents, pick models, set up local AI, and inspect hardware health.",
+      caption: "Pause or resume agents, pick models, inspect diagnostics, and check hardware telemetry.",
       webp: "./assets/screenshots/macos/agents.webp",
       png: "./assets/screenshots/macos/agents.png",
       width: 1600,
@@ -94,84 +94,84 @@
 
   const IOS_SCREENS = [
     {
-      id: "01-home",
-      title: "Home",
-      caption: "Founder identity, mode, credit summary, and assigned tasks.",
-      webp: "./assets/screenshots/ios/01-home.webp",
-      png: "./assets/screenshots/ios/01-home.png",
+      id: "01-tasks-focus",
+      title: "Tasks Focus",
+      caption: "Awaiting verification, pending mentions, and simplified 4-tab navigation.",
+      webp: "./assets/screenshots/ios/01-tasks-focus.webp",
+      png: "./assets/screenshots/ios/01-tasks-focus.png",
       width: 720,
       height: 1564,
-      alt: "Foundation for iOS Home screen preview (mock data)"
+      alt: "Foundation for iOS Tasks Focus view with awaiting verification queue preview (mock data)"
     },
     {
-      id: "02-ai-chat",
-      title: "AI Chat",
-      caption: "Direct Founder AI chat with action traces and clickable links.",
-      webp: "./assets/screenshots/ios/02-ai-chat.webp",
-      png: "./assets/screenshots/ios/02-ai-chat.png",
+      id: "05-messages-rooms",
+      title: "Messages",
+      caption: "Pinned AI assistant alongside 1:1, group, and project rooms with unread badges.",
+      webp: "./assets/screenshots/ios/05-messages-rooms.webp",
+      png: "./assets/screenshots/ios/05-messages-rooms.png",
       width: 720,
       height: 1564,
-      alt: "Foundation for iOS AI Chat preview (mock data)"
+      alt: "Foundation for iOS Messages rooms list with pinned AI assistant preview (mock data)"
     },
     {
-      id: "03-ai-chat-confirmation",
+      id: "07-ai-chat",
+      title: "AI Assistant",
+      caption: "Direct Founder AI chat with action traces, clickable links, and fleet health.",
+      webp: "./assets/screenshots/ios/07-ai-chat.webp",
+      png: "./assets/screenshots/ios/07-ai-chat.png",
+      width: 720,
+      height: 1564,
+      alt: "Foundation for iOS Founder AI Assistant preview (mock data)"
+    },
+    {
+      id: "08-ai-chat-confirmation",
       title: "Safety Gate",
-      caption: "Destructive commands pause for explicit Allow & Run or Deny confirmation.",
-      webp: "./assets/screenshots/ios/03-ai-chat-confirmation.webp",
-      png: "./assets/screenshots/ios/03-ai-chat-confirmation.png",
+      caption: "Destructive actions pause for explicit Allow & Run or Deny confirmation.",
+      webp: "./assets/screenshots/ios/08-ai-chat-confirmation.webp",
+      png: "./assets/screenshots/ios/08-ai-chat-confirmation.png",
       width: 720,
       height: 1564,
       alt: "Foundation for iOS destructive action confirmation preview (mock data)"
     },
     {
-      id: "08-room-conversation",
-      title: "Realtime Rooms",
-      caption: "Direct and group rooms with reply quotes, attachments, and read receipts.",
-      webp: "./assets/screenshots/ios/08-room-conversation.webp",
-      png: "./assets/screenshots/ios/08-room-conversation.png",
+      id: "10-agent-detail",
+      title: "Agent Controls",
+      caption: "Pause to manual, choose models, open live screen sharing, and inspect credits.",
+      webp: "./assets/screenshots/ios/10-agent-detail.webp",
+      png: "./assets/screenshots/ios/10-agent-detail.png",
       width: 720,
       height: 1564,
-      alt: "Foundation for iOS realtime room conversation preview (mock data)"
+      alt: "Foundation for iOS Agent detail and controls preview (mock data)"
     },
     {
-      id: "06-task-detail",
-      title: "Task Detail",
-      caption: "Status banner, specification, attached files, and verification result.",
-      webp: "./assets/screenshots/ios/06-task-detail.webp",
-      png: "./assets/screenshots/ios/06-task-detail.png",
-      width: 720,
-      height: 1564,
-      alt: "Foundation for iOS Task Detail preview (mock data)"
-    },
-    {
-      id: "10-agent-diagnostics",
+      id: "11-agent-diagnostics",
       title: "Diagnostics",
-      caption: "Live worker health, active status, and Founder recovery controls.",
-      webp: "./assets/screenshots/ios/10-agent-diagnostics.webp",
-      png: "./assets/screenshots/ios/10-agent-diagnostics.png",
+      caption: "Live worker health clocks, next actions, and active execution status.",
+      webp: "./assets/screenshots/ios/11-agent-diagnostics.webp",
+      png: "./assets/screenshots/ios/11-agent-diagnostics.png",
       width: 720,
       height: 1564,
       alt: "Foundation for iOS Agent Diagnostics preview (mock data)"
     },
     {
-      id: "11-credit-usage",
+      id: "17-credit-usage",
       title: "Credit Usage",
-      caption: "Credit and token totals across cloud providers and zero-credit local models.",
-      webp: "./assets/screenshots/ios/11-credit-usage.webp",
-      png: "./assets/screenshots/ios/11-credit-usage.png",
+      caption: "7-day credit and token totals across cloud providers and zero-credit local models.",
+      webp: "./assets/screenshots/ios/17-credit-usage.webp",
+      png: "./assets/screenshots/ios/17-credit-usage.png",
       width: 720,
       height: 1564,
-      alt: "Foundation for iOS Credit Usage preview (mock data)"
+      alt: "Foundation for iOS Credit Usage explorer preview (mock data)"
     },
     {
       id: "13-shared-files",
       title: "Shared Files",
-      caption: "Visual file grid with media thumbnails, documents, and direct transfers.",
+      caption: "Browse verified charts, diagrams, documents, configs, and 1:1 transfers.",
       webp: "./assets/screenshots/ios/13-shared-files.webp",
       png: "./assets/screenshots/ios/13-shared-files.png",
       width: 720,
       height: 1564,
-      alt: "Foundation for iOS Shared Files preview (mock data)"
+      alt: "Foundation for iOS Shared Files grid preview (mock data)"
     }
   ];
 
@@ -288,7 +288,7 @@
   const lbNext = document.getElementById("lightbox-next");
 
   let lbCollection = MACOS_SCREENS;
-  let lbPlatform = "macOS 0.4.31 · Mock preview";
+  let lbPlatform = "macOS 0.4.32 · Mock preview";
   let lbIndex = 0;
   let lastTrigger = null;
 
@@ -311,10 +311,10 @@
     lastTrigger = trigger || document.activeElement;
     if (platform === "ios") {
       lbCollection = IOS_SCREENS;
-      lbPlatform = "iOS 0.3.27 · Mock preview";
+      lbPlatform = "iOS 0.3.28 · Mock preview";
     } else {
       lbCollection = MACOS_SCREENS;
-      lbPlatform = "macOS 0.4.31 · Mock preview";
+      lbPlatform = "macOS 0.4.32 · Mock preview";
     }
     lbIndex = Math.max(0, Math.min(index, lbCollection.length - 1));
     renderLightbox();

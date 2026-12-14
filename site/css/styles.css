@@ -1019,6 +1019,103 @@ div[id="docs"] {
   color: var(--ink-secondary);
 }
 
+/* Philosophy & Shared Learning */
+.philosophy-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 20px;
+  align-items: stretch;
+}
+
+.manifesto-card {
+  display: flex;
+  flex-direction: column;
+  padding: clamp(22px, 2.8vw, 30px);
+  border-radius: var(--radius-lg);
+  background: var(--bg-page);
+  border: 1px solid var(--border-light);
+  border-left: 4px solid var(--accent);
+}
+
+.manifesto-list {
+  list-style: none;
+  margin: 0 0 22px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.manifesto-list li {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.manifesto-list strong {
+  font-size: 1rem;
+  font-weight: 720;
+  color: var(--ink-primary);
+  letter-spacing: -0.015em;
+}
+
+.manifesto-list span {
+  font-size: 0.92rem;
+  color: var(--ink-secondary);
+}
+
+.manifesto-links {
+  margin-top: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.evolve-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.evolve-card {
+  flex: 1 1 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 20px 22px;
+  border-radius: var(--radius-lg);
+  background: var(--bg-page);
+  border: 1px solid var(--border-light);
+}
+
+.evolve-badge {
+  display: inline-flex;
+  align-self: flex-start;
+  padding: 3px 10px;
+  margin-bottom: 10px;
+  border-radius: 999px;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 600;
+  background: var(--accent-soft);
+  color: var(--accent-soft-ink);
+  border: 1px solid rgba(82, 63, 141, 0.16);
+}
+
+.evolve-card h3 {
+  margin: 0 0 6px;
+  font-size: 1.04rem;
+  font-weight: 720;
+  letter-spacing: -0.015em;
+  color: var(--ink-primary);
+}
+
+.evolve-card p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--ink-secondary);
+}
+
 /* Quick Start & Docs */
 .command-card {
   max-width: 900px;
@@ -1109,8 +1206,9 @@ div[id="docs"] {
   flex-direction: column;
   padding: 20px;
   border-radius: var(--radius-md);
-  background: var(--bg-page);
+  background: var(--bg-surface);
   border: 1px solid var(--border-light);
+  box-shadow: var(--shadow-sm);
 }
 
 .repo-card-head {
@@ -1161,8 +1259,9 @@ div[id="docs"] {
   gap: 4px;
   padding: 15px 18px;
   border-radius: var(--radius-md);
-  background: var(--bg-page);
+  background: var(--bg-surface);
   border: 1px solid var(--border-light);
+  box-shadow: var(--shadow-sm);
   text-decoration: none;
   color: var(--ink-secondary);
   font-size: 0.88rem;
@@ -1415,6 +1514,7 @@ div[id="docs"] {
   }
 
   .pillars-grid,
+  .philosophy-grid,
   .repos-grid {
     grid-template-columns: minmax(0, 1fr);
   }
